@@ -4,6 +4,7 @@ import { Footer } from "@/components/layout/Footer";
 import { HeroV2 } from "@/components/sections/HeroV2";
 import { About } from "@/components/sections/About";
 import { PageTransition } from "@/components/motion/PageTransition";
+import { HeroTransition } from "@/components/sections/HeroTransition";
 
 // Dynamic imports for components below the fold
 const Services = dynamic(() => import("@/components/sections/Services").then(mod => mod.Services));
@@ -18,11 +19,8 @@ export default function Home() {
       <Navbar />
       <main>
         <HeroV2 />
-        <About />
-        <Services />
-        <Accreditations />
+        <HeroTransition />
         <AuditQuizzV2 />
-        <Agenda />
         <Contact />
       </main>
       <Footer />

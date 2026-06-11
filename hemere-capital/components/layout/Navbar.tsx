@@ -4,17 +4,18 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, User, Shield } from "lucide-react";
+import { Menu, X, User, Shield, PhoneCall } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
   { name: "Accueil", href: "/" },
-  { name: "Services", href: "#services" },
-  { name: "Immobilier", href: "https://www.otaree.com/" },
-  { name: "Simulation", href: "#audit-v2" },
-  { name: "Agenda", href: "#agenda" },
-  { name: "Contact", href: "#contact" },
+  { name: "Qui sommes-nous", href: "/about" },
+  { name: "Notre démarche", href: "/notre-demarche" },
+  { name: "Vos objectifs patrimoniaux", href: "/services" },
+  { name: "Nos solutions", href: "/solutions" },
+  // { name: "Simulation", href: "#audit-v2" },
+  // { name: "Agenda", href: "#agenda" },
 ];
 
 export function Navbar() {
@@ -49,12 +50,12 @@ export function Navbar() {
               className="object-contain"
             />
           </div>
-          <span className={cn(
+          {/* <span className={cn(
             "font-bold text-xl tracking-tight transition-colors",
             isScrolled ? "text-brand-blue-deep dark:text-white" : "text-white"
           )}>
             HEMERE <span className="text-brand-yellow font-accent font-normal italic">Capital</span>
-          </span>
+          </span> */}
         </Link>
 
         {/* Desktop Nav */}
@@ -74,7 +75,7 @@ export function Navbar() {
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-yellow transition-all duration-300 group-hover:w-full" />
             </Link>
           ))}
-          <Link
+          {/* <Link
             href="/admin"
             className={cn(
               "group flex items-center space-x-4 text-[11px] font-bold uppercase tracking-[0.2em] transition-all",
@@ -88,9 +89,9 @@ export function Navbar() {
             <div className="w-9 h-9 rounded-full border border-brand-yellow/30 flex items-center justify-center group-hover:bg-brand-yellow group-hover:border-brand-yellow transition-all duration-300">
               <Shield className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
             </div>
-          </Link>
+          </Link> */}
 
-          <Link
+          {/* <Link
             href="https://my.wizio.fr/"
             target="blank"
             className={cn(
@@ -104,6 +105,22 @@ export function Navbar() {
             </span>
             <div className="w-9 h-9 rounded-full border border-brand-yellow/30 flex items-center justify-center group-hover:bg-brand-yellow group-hover:border-brand-yellow transition-all duration-300">
               <User className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
+            </div>
+          </Link> */}
+
+          <Link
+            href="/contact"
+            className={cn(
+              "group flex items-center space-x-4 text-[11px] font-bold uppercase tracking-[0.2em] transition-all",
+              isScrolled ? "text-brand-blue-deep" : "text-white"
+            )}
+          >
+            <span className="relative">
+              Contact
+              <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-brand-yellow transition-all duration-500 group-hover:w-full" />
+            </span>
+            <div className="w-9 h-9 rounded-full border border-brand-yellow flex items-center justify-center group-hover:bg-brand-yellow group-hover:border-brand-yellow transition-all duration-300">
+              <PhoneCall className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
             </div>
           </Link>
 
@@ -161,8 +178,7 @@ export function Navbar() {
               </Link>
 
               <Link
-                href="https://my.wizio.fr/"
-                target="blank"
+                href="/contact"
                 className={cn(
                   "group flex items-center space-x-4 text-[11px] font-bold uppercase tracking-[0.2em] transition-all",
                   "text-brand-blue-deep dark:text-white"
@@ -170,11 +186,11 @@ export function Navbar() {
                 onClick={() => setMobileMenuOpen(false)}
               >
                 <span className="relative">
-                  Espace Client
+                  Contact
                   <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-brand-yellow transition-all duration-500 group-hover:w-full" />
                 </span>
                 <div className="w-9 h-9 rounded-full border border-brand-yellow/30 flex items-center justify-center group-hover:bg-brand-yellow group-hover:border-brand-yellow transition-all duration-300">
-                  <User className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
+                  <PhoneCall className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
                 </div>
               </Link>
             </div>

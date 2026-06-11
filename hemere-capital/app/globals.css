@@ -7,11 +7,11 @@
 @layer base {
   :root {
     /* Primary Yellows (Gold) */
-    --brand-yellow: #ffde95;
+    --brand-yellow: #f1ca73;
     --brand-yellow-dark: #f1ca73;
 
     /* Dominant Blues (Slate/Steel) */
-    --brand-blue-deep: #313E45;
+    --brand-blue-deep: #5D7480;
     --brand-blue-main: #3E5663;
     --brand-blue-muted: #648394;
     --brand-blue-light: #7EA7BE;
@@ -47,14 +47,14 @@
   h4,
   h5,
   h6 {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Poppins', arial;
     font-weight: 600;
     letter-spacing: -0.02em;
   }
 
   /* Times Italic Accent */
   .font-accent {
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Times', arial;
     font-style: italic;
   }
 
@@ -77,7 +77,7 @@
   --color-brand-blue-sky: var(--brand-blue-sky);
 
   --font-poppins: var(--font-poppins);
-  --font-accent: 'Times New Roman', Times, serif;
+  --font-accent: 'Times', arial&;
 
   --spacing-page: var(--padding-page);
 
