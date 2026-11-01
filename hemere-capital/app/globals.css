@@ -11,7 +11,7 @@
     --brand-yellow-dark: #f1ca73;
 
     /* Dominant Blues (Slate/Steel) */
-    --brand-blue-deep: #5D7480;
+    --brand-blue-deep: #313E45;
     --brand-blue-main: #3E5663;
     --brand-blue-muted: #648394;
     --brand-blue-light: #7EA7BE;
@@ -23,6 +23,9 @@
 
     /* Layout */
     --padding-page: 2rem;
+
+    /*Ocre */
+    --brand-ocre: #BF4F30 ;
   }
 
   @media (prefers-color-scheme: dark) {
@@ -75,6 +78,7 @@
   --color-brand-blue-muted: var(--brand-blue-muted);
   --color-brand-blue-light: var(--brand-blue-light);
   --color-brand-blue-sky: var(--brand-blue-sky);
+  --color-brand-ocre: var(--brand-ocre);
 
   --font-poppins: var(--font-poppins);
   --font-accent: 'Times', arial&;
@@ -228,7 +232,7 @@
   --sidebar-ring: oklch(0.708 0 0);
 }
 
-.dark {
+/* .dark {
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.205 0 0);
@@ -260,4 +264,4 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
-}
+} */

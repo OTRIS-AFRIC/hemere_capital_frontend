@@ -2,70 +2,83 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { FadeIn } from "@/components/motion/FadeIn";
-import { Award, Shield } from "lucide-react";
-import {FaLinkedin as Linkedin} from "react-icons/fa";
+import { Phone, ArrowRight } from "lucide-react";
+
 export function FounderSection() {
   return (
-    <section className="py-20 md:py-28 bg-white text-brand-blue-deep px-4 md:px-8 lg:px-page">
-      <div className="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+    <section className="py-16 md:py-24 bg-white px-4 md:px-8 lg:px-page">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         
-        {/* Colonne Gauche : Photo Portrait */}
-        <div className="lg:col-span-5 relative w-full max-w-md mx-auto aspect-[4/5] sm:aspect-square lg:aspect-[4/5]">
-          <FadeIn direction="right" delay={0.2} className="w-full h-full">
-            <div className="absolute -bottom-4 -left-4 w-full h-full bg-brand-yellow/10 rounded-2xl -z-10" />
-            <div className="w-full h-full relative overflow-hidden rounded-2xl shadow-xl border border-brand-blue-deep/10">
-              <Image
-                src="/hemeres.jpg"
-                alt="Emmanuel SALÉ - Directeur associé HEMERE CAPITAL"
-                fill
-                className="object-cover"
-                sizes="(max-w: 1024px) 100vw, 35vw"
-              />
-            </div>
+        {/* Colonne Gauche : Photo du Fondateur */}
+        <div className="lg:col-span-5 relative w-full aspect-[4/5] max-w-md mx-auto overflow-hidden shadow-xl">
+          <FadeIn direction="up" className="w-full h-full relative">
+            <Image
+              src="/Photo3 .JPG"
+              alt="Emmanuel SALÉ - Directeur Général & Fondateur d'Héméré Capital"
+              fill
+              priority
+              className="object-cover object-center"
+              sizes="(max-w: 1024px) 100vw, 35vw"
+            />
           </FadeIn>
         </div>
 
-        {/* Colonne Droite : Texte & Profil LinkedIn */}
+        {/* Colonne Droite : Présentation & Carte de Contact */}
         <div className="lg:col-span-7 space-y-6">
-          <FadeIn direction="left" delay={0.3}>
-            <div className="flex items-center justify-between border-b border-brand-blue-deep/10 pb-4">
-              <div>
-                <h2 className="text-2xl sm:text-3xl font-bold">Emmanuel SALÉ</h2>
-                <p className="text-brand-yellow font-medium mt-1">Directeur & Fondateur</p>
-              </div>
-              
-              {/* Icône LinkedIn du cabinet */}
-              <a 
-                href="https://linkedin.com/company/hemere-capital" // Lien vers la page LinkedIn
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="p-3 bg-brand-blue-deep text-white rounded-full hover:bg-brand-yellow hover:text-brand-blue-deep transition-all shadow-md active:scale-95"
-                title="Suivez HEMERE CAPITAL sur LinkedIn"
-              >
-                <Linkedin size={24} />
-              </a>
+          <FadeIn direction="up">
+            <span className="text-xs font-serif font-bold tracking-widest text-brand-blue-deep uppercase block mb-1">
+              DIRECTION & FONDATION
+            </span>
+            <h2 className="text-2xl sm:text-4xl font-serif font-semibold uppercase text-brand-blue-deep">
+              Emmanuel SALÉ
+            </h2>
+            <span className="text-xs font-serif uppercase tracking-widest text-[#BF4F30] font-semibold block mb-4">
+              Directeur Général & Fondateur
+            </span>
+
+            <div className="w-12 h-[2px] my-3" style={{ backgroundColor: "var(--brand-yellow, #f1ca73)" }} />
+
+            <blockquote className="border-l-2 border-brand-blue-deep pl-4 my-6 font-serif italic text-base text-gray-700">
+              « Le plus difficile, c&apos;est de décider d&apos;agir. Le reste ne tient qu&apos;à la persévérance. »
+            </blockquote>
+
+            <div className="space-y-4 text-sm sm:text-base text-gray-700 font-light leading-relaxed mb-8">
+              <p>
+                Passionné de gestion de patrimoine et de finances, Emmanuel Salé guide ses clients avec rigueur, exigence et transparence.
+              </p>
+              <p>
+                Certifié et accrédité (CIF, IAS, IOBSP, Carte T), il met un point d&apos;honneur à ce que chaque accompagnement repose sur des bases juridiques et fiscales irréprochables.
+              </p>
             </div>
           </FadeIn>
 
-          <FadeIn direction="left" delay={0.4} className="space-y-4 text-base sm:text-lg text-brand-blue-deep/80 font-light leading-relaxed">
-            <p>
-              Titulaire des Masters en Droit et Ingénierie en Gestion de Patrimoine, Emmanuel accompagne ses clients depuis 2015. 
-            </p>
-            <p>
-              Son expertise 360° (civile, fiscale, financière) permet de transformer des problématiques complexes en opportunités concrètes.
-            </p>
-          </FadeIn>
+          {/* Bloc de contact direct du fondateur */}
+          <div className="bg-[#313E45] text-white p-6 sm:p-8 shadow-md flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div className="flex items-center gap-4">
+              <div className="p-3 bg-white/10 rounded-full text-[#f1ca73] shrink-0">
+                <Phone size={20} strokeWidth={1.5} />
+              </div>
+              <div>
+                <span className="text-[10px] font-serif uppercase tracking-widest text-gray-400 block mb-1">
+                  Ligne Directe
+                </span>
+                <span className="text-lg font-mono font-bold text-white tracking-tight">
+                  06 26 70 18 82
+                </span>
+              </div>
+            </div>
 
-          {/* Badges de qualifications rapides */}
-          <FadeIn direction="left" delay={0.5} className="flex flex-wrap gap-4 pt-2">
-            <span className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider bg-brand-blue-deep/5 px-4 py-2.5 rounded-lg text-brand-blue-deep">
-              <Award className="w-4 h-4 text-brand-yellow" /> Master Ingénierie Patrimoniale
-            </span>
-            <span className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider bg-brand-blue-deep/5 px-4 py-2.5 rounded-lg text-brand-blue-deep">
-              <Shield className="w-4 h-4 text-brand-yellow" /> Expertise Civile & Fiscale
-            </span>
-          </FadeIn>
+            <Link 
+              href="/contact"
+              className="w-full sm:w-auto bg-[#f1ca73] hover:bg-white text-brand-blue-deep text-xs font-serif font-semibold uppercase tracking-widest py-3 px-6 transition-colors flex items-center justify-center gap-2 shadow-sm shrink-0"
+            >
+              <span>Prendre RDV</span>
+              <ArrowRight size={14} />
+            </Link>
+          </div>
+
         </div>
 
       </div>

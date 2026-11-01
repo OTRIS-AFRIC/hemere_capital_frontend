@@ -1,86 +1,126 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { FadeIn } from "@/components/motion/FadeIn";
+import { motion, Variants } from "framer-motion";
 import { Handshake, Search, Compass, RefreshCw } from "lucide-react";
 
 export function ProcessTimeline() {
   const steps = [
     {
       number: "01",
-      icon: <Handshake className="w-8 h-8 text-brand-blue-deep" />,
+      icon: <Handshake className="w-4 h-4 md:w-5 h-5 text-brand-blue-deep" />,
       title: "Rencontre",
-      description: "Nous prenons le temps de vous connaître afin de comprendre votre histoire, votre situation et vos objectifs."
+      description: "Nous prenons le temps de vous connaître afin de comprendre votre histoire, votre situation et vos objectifs.",
+      tag: "Écoute"
     },
     {
       number: "02",
-      icon: <Search className="w-8 h-8 text-brand-blue-deep" />,
+      icon: <Search className="w-4 h-4 md:w-5 h-5 text-brand-blue-deep" />,
       title: "Diagnostic",
-      description: "Nous analysons avec précision l’ensemble des informations que vous nous transmettez pour établir une vision claire de votre situation."
+      description: "Nous analysons avec précision l’ensemble des informations que vous nous transmettez pour établir une vision claire de votre situation.",
+      tag: "Analyse"
     },
     {
       number: "03",
-      icon: <Compass className="w-8 h-8 text-brand-blue-deep" />,
+      icon: <Compass className="w-4 h-4 md:w-5 h-5 text-brand-blue-deep" />,
       title: "Stratégie",
-      description: "Nous élaborons une stratégie personnalisée en proposant des solutions et des orientations adaptées à vos besoins."
+      description: "Nous élaborons une stratégie personnalisée en proposant des solutions et des orientations adaptées à vos besoins.",
+      tag: "Sur-mesure"
     },
     {
       number: "04",
-      icon: <RefreshCw className="w-8 h-8 text-brand-blue-deep" />,
+      icon: <RefreshCw className="w-4 h-4 md:w-5 h-5 text-brand-blue-deep" />,
       title: "Suivi",
-      description: "Nous assurons un accompagnement dans la durée, avec au minimum un rendez-vous annuel pour ajuster votre stratégie."
+      description: "Nous assurons un accompagnement dans la durée, avec au minimum un rendez-vous annuel pour ajuster votre stratégie.",
+      tag: "Pérennité"
     }
   ];
 
+  const cardVariants: Variants = {
+    hidden: { 
+      opacity: 0, 
+      y: 40 
+    },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { 
+        duration: 0.6, 
+        ease: [0.16, 1, 0.3, 1]
+      }
+    }
+  };
+
   return (
-    <div className="relative w-full">
-      
-      {/* Ligne lumineuse horizontale conductrice (cachée sur mobile, visible sur lg) */}
-      <div className="absolute top-[75px] left-[12.5%] right-[12.5%] h-0.5 bg-white/10 hidden lg:block z-0">
-        {/* Effet de flux lumineux animé qui traverse la ligne */}
-        <motion.div 
-          initial={{ left: "-100%" }}
-          animate={{ left: "100%" }}
-          transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
-          className="absolute top-0 bottom-0 w-1/3 bg-gradient-to-r from-transparent via-brand-yellow to-transparent"
-        />
-      </div>
+    <div className="relative w-full py-4 select-none overflow-hidden">
 
-      {/* Grille des étapes */}
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 relative z-10">
-        {steps.map((step, index) => (
-          <FadeIn key={index} direction="up" delay={0.2 + index * 0.1} className="relative group">
-            
-            {/* Conteneur principal de la carte (Inspiré des cartes grises de image_962701.jpg) */}
-            <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 sm:p-8 flex flex-col items-center text-center h-full transition-all duration-300 hover:border-brand-yellow/30 hover:bg-white/[0.08] relative">
-              
-              {/* Bulle d'étape numérotée absolue */}
-              <span className="absolute top-4 right-4 text-xs font-bold font-mono text-white/20 tracking-wider">
-                {step.number}
-              </span>
+      {/* HALO DE LUMIÈRE DISCRET */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] h-[280px] bg-brand-yellow/5 rounded-full blur-[60px] pointer-events-none z-0" />
 
-              {/* Conteneur de l'icône avec point de connexion (Inspiré des nœuds lumineux du schéma) */}
-              <div className="relative mb-6">
-                <div className="p-4 bg-white rounded-2xl shadow-lg relative z-10 group-hover:scale-110 transition-transform duration-300">
-                  {step.icon}
+      <div className="relative max-w-5xl mx-auto px-2 sm:px-4 z-10">
+
+        {/* LIGNE CENTRALE : Fixée du premier au dernier nœud */}
+        <div className="absolute left-1/2 -translate-x-1/2 top-[24px] sm:top-[32px] bottom-[24px] sm:bottom-[32px] w-[1px] bg-gradient-to-b from-brand-yellow via-brand-blue-deep/30 to-brand-blue-deep/10 z-0" />
+
+        {/* CONTENEUR SIMPLE SANS SE DECLENCHER GLOBALEMENT */}
+        <div className="space-y-4 sm:space-y-6 relative z-10">
+          {steps.map((step, index) => {
+            const isEven = index % 2 === 0;
+
+            return (
+              <motion.div
+                key={index}
+                variants={cardVariants}
+                initial="hidden"
+                whileInView="visible"
+                // viewport individuel : déclenche la carte uniquement quand elle entre dans l'écran
+                viewport={{ once: true, margin: "-80px", amount: 0.3 }}
+                className={`flex items-start relative w-full ${isEven ? "flex-row" : "flex-row-reverse"
+                  }`}
+              >
+
+                {/* 1. BLOC CARD */}
+                <div className={`w-1/2 ${isEven ? "pr-5 sm:pr-8 md:pr-10" : "pl-5 sm:pl-8 md:pl-10"}`}>
+                  <div className="group relative bg-white border border-brand-blue-deep/5 rounded-xl p-3 sm:p-5 transition-all duration-300 hover:border-brand-yellow/40 hover:shadow-[0_8px_25px_rgba(0,0,0,0.03)] flex flex-col justify-between min-h-[110px] sm:min-h-[130px]">
+
+                    <div>
+                      {/* Entête avec numéros */}
+                      <div className="flex items-center justify-between mb-1.5 sm:mb-2.5">
+                        <span className="text-sm sm:text-lg font-black font-serif text-brand-yellow transition-colors">
+                          {step.number}
+                        </span>
+                      </div>
+
+                      {/* Titre */}
+                      <h3 className="text-xs sm:text-base font-bold tracking-tight text-brand-blue-deep mb-1 group-hover:text-brand-yellow transition-colors">
+                        {step.title}
+                      </h3>
+
+                      {/* Description */}
+                      <p className="text-[10px] sm:text-xs md:text-sm text-black font-light leading-normal sm:leading-relaxed line-clamp-3 sm:line-clamp-none">
+                        {step.description}
+                      </p>
+                    </div>
+                  </div>
                 </div>
-                {/* Point lumineux de connexion */}
-                <div className="absolute -bottom-10 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-brand-yellow opacity-0 group-hover:opacity-100 transition-opacity hidden lg:block shadow-[0_0_10px_#fff]" />
-              </div>
 
-              {/* Titre de l'étape */}
-              <h3 className="text-xl font-bold tracking-tight mb-4 text-white group-hover:text-brand-yellow transition-colors">
-                {step.title}
-              </h3>
+                {/* 2. LE NOEUD CENTRAL */}
+                <div className="absolute left-1/2 -translate-x-1/2 top-[24px] sm:top-[32px] flex items-center justify-center z-20">
+                  <motion.div
+                    whileHover={{ scale: 1.05 }}
+                    className="w-7 h-7 sm:w-9 sm:h-9 rounded-lg bg-white border border-brand-blue-deep/10 flex items-center justify-center shadow-md transition-shadow group-hover:shadow-[0_0_10px_rgba(212,163,89,0.3)]"
+                  >
+                    {step.icon}
+                  </motion.div>
+                </div>
 
-              {/* Description de l'étape */}
-              <p className="text-sm sm:text-base text-white/70 font-light leading-relaxed mt-auto">
-                {step.description}
-              </p>
+                {/* 3. ESPACE VIDE POUR COUVRIR L'AUTRE MOITIÉ */}
+                <div className="w-1/2" />
 
-            </div>
-          </FadeIn>
-        ))}
+              </motion.div>
+            );
+          })}
+        </div>
+
       </div>
     </div>
   );

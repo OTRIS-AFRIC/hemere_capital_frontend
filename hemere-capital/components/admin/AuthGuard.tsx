@@ -10,15 +10,15 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
 
   React.useEffect(() => {
     const checkAuth = () => {
-      // Don't protect the login page itself to avoid infinite redirect loops
       if (pathname === "/admin/login") {
         setIsAuthorized(true)
         return
       }
 
-      const isAuthenticated = localStorage.getItem("hemere_admin_auth") === "true"
+      const token = localStorage.getItem("admin_token")
 
-      if (!isAuthenticated) {
+      if (!token) {
+        setIsAuthorized(false)
         router.push("/admin/login")
       } else {
         setIsAuthorized(true)

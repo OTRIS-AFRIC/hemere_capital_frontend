@@ -7,7 +7,9 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'images.unsplash.com',
+        hostname: 'api-hemere-capital.nervyx.com',
+        port: "",
+        pathname: '/**',
       },
     ],
   },
