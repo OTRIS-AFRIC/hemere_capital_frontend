@@ -12,8 +12,10 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Héméré Capital | Conseil en Gestion de Patrimoine",
-  description: "Créateur de Patrimoine - Accompagnement sur mesure en optimisation fiscale, retraite, immobilier et transmission.",
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://hemere-capital.fr"),
+  title: "HEMERE CAPITAL | Conseil en gestion de patrimoine",
+  description:
+    "Notre expertise patrimoniale au service de vos ambitions : structurer, optimiser et transmettre votre patrimoine avec un interlocuteur dédié et une stratégie construite pour vous.",
 };
 
 export default function RootLayout({
