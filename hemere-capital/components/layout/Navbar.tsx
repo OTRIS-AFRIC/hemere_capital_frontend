@@ -88,19 +88,16 @@ export function Navbar({ links = [] }: { links?: NavLink[] }) {
       <div
         className={cn(
           "mx-auto flex max-w-7xl items-center justify-between transition-all duration-300",
-          isScrolled
-            ? "rounded-2xl border border-white/20 bg-white/95 px-6 py-2 shadow-lg backdrop-blur-md"
-            : "bg-transparent px-2 py-0",
+          // Fond toujours clair : le logo (texte foncé) reste lisible sur les bandeaux sombres
+          "rounded-2xl border border-brand-blue-light/20 bg-white/95 px-6 py-1 backdrop-blur-md",
+          isScrolled ? "shadow-lg" : "shadow-md",
         )}
       >
         {/* Logo */}
-        <Link href="/" className="group relative flex items-center">
-          <div className="relative mr-3 h-16 w-16 transition-transform duration-300 group-hover:scale-105">
-            <Image src="/HEMERE logo 200x200px-sRGB.png" alt="Logo HEMERE CAPITAL" fill sizes="64px" className="object-contain" />
+        <Link href="/" className="group relative flex items-center" aria-label="HEMERE CAPITAL, retour à l'accueil">
+          <div className="relative h-[72px] w-[72px] transition-transform duration-300 group-hover:scale-105">
+            <Image src="/HEMERE logo 200x200px-sRGB.png" alt="HEMERE CAPITAL" fill priority sizes="72px" className="object-contain" />
           </div>
-          <span className={cn("text-lg font-bold tracking-tight", isScrolled ? "text-brand-blue-deep" : "text-white")}>
-            HEMERE <span className="font-accent font-normal text-brand-yellow-dark">Capital</span>
-          </span>
         </Link>
 
         {/* Navigation desktop */}
@@ -111,7 +108,7 @@ export function Navbar({ links = [] }: { links?: NavLink[] }) {
                 href={link.href}
                 className={cn(
                   "flex items-center gap-1 py-2 text-[13px] font-medium uppercase tracking-wide transition-colors hover:text-brand-yellow-dark",
-                  isScrolled ? "text-brand-blue-deep/80" : "text-white/90",
+                  "text-brand-blue-deep/80",
                   isActive(pathname, link.href) && "text-brand-yellow-dark",
                 )}
               >
@@ -131,9 +128,7 @@ export function Navbar({ links = [] }: { links?: NavLink[] }) {
             href="/espace-client"
             className={cn(
               "flex items-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold transition-colors",
-              isScrolled
-                ? "border-brand-blue-deep/20 text-brand-blue-deep hover:bg-brand-blue-deep hover:text-white"
-                : "border-white/30 text-white hover:bg-white/10",
+              "border-brand-blue-deep/20 text-brand-blue-deep hover:bg-brand-blue-deep hover:text-white",
             )}
           >
             <User className="h-4 w-4" />
@@ -143,7 +138,7 @@ export function Navbar({ links = [] }: { links?: NavLink[] }) {
 
         {/* Bouton menu mobile */}
         <button
-          className={cn("p-2 xl:hidden", isScrolled ? "text-brand-blue-deep" : "text-white")}
+          className="p-2 text-brand-blue-deep xl:hidden"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label={mobileMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
           aria-expanded={mobileMenuOpen}
