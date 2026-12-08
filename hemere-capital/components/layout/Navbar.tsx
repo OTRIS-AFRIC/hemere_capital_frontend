@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, User, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { NAVIGATION, type NavLink } from "@/lib/site";
+import type { NavLink } from "@/lib/site";
 
 function isActive(pathname: string, href: string) {
   const base = href.split("#")[0];
@@ -62,7 +62,8 @@ function DesktopDropdown({ link }: { link: NavLink }) {
   );
 }
 
-export function Navbar() {
+/** La navigation est passée par le layout serveur pour ne pas embarquer le contenu du site côté client. */
+export function Navbar({ links = [] }: { links?: NavLink[] }) {
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -104,7 +105,7 @@ export function Navbar() {
 
         {/* Navigation desktop */}
         <nav className="hidden items-center gap-6 xl:flex" aria-label="Navigation principale">
-          {NAVIGATION.map((link) => (
+          {links.map((link) => (
             <div key={link.href} className="group relative">
               <Link
                 href={link.href}
@@ -161,7 +162,7 @@ export function Navbar() {
             className="mt-3 max-h-[80vh] overflow-y-auto rounded-2xl border border-brand-blue-light/20 bg-white shadow-xl xl:hidden"
           >
             <div className="flex flex-col p-6">
-              {NAVIGATION.map((link) => (
+              {links.map((link) => (
                 <div key={link.href} className="border-b border-brand-blue-light/15 py-3">
                   <div className="flex items-center justify-between">
                     <Link href={link.href} className="font-semibold uppercase tracking-wide text-brand-blue-deep">

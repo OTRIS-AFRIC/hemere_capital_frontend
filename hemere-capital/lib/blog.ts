@@ -1,4 +1,4 @@
-import { API_URL } from "@/lib/site";
+import { API_URL } from "@/lib/api";
 
 export const BLOG_THEMES = [
   "Fiscalité",
@@ -29,7 +29,7 @@ const REVALIDATE = 300;
 
 export async function fetchPosts(): Promise<PostSummary[]> {
   try {
-    const res = await fetch(`${API_URL}/api/blog/posts?per_page=100`, { next: { revalidate: REVALIDATE } });
+    const res = await fetch(`${API_URL}/blog/posts?per_page=100`, { next: { revalidate: REVALIDATE } });
     if (!res.ok) return [];
     const body = await res.json();
     return (body.data ?? []) as PostSummary[];
@@ -40,7 +40,7 @@ export async function fetchPosts(): Promise<PostSummary[]> {
 
 export async function fetchPost(slug: string): Promise<Post | null> {
   try {
-    const res = await fetch(`${API_URL}/api/blog/posts/${encodeURIComponent(slug)}`, { next: { revalidate: REVALIDATE } });
+    const res = await fetch(`${API_URL}/blog/posts/${encodeURIComponent(slug)}`, { next: { revalidate: REVALIDATE } });
     if (!res.ok) return null;
     const body = await res.json();
     return (body.data ?? body) as Post;

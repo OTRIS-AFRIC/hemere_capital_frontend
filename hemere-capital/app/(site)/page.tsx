@@ -97,7 +97,7 @@ export default function Home() {
               className="relative h-full w-full"
               style={{ clipPath: "polygon(20% 0%, 80% 0%, 100% 20%, 100% 80%, 80% 100%, 20% 100%, 0% 80%, 0% 20%)" }}
             >
-              <Image src="/hemeres.jpg" alt="HEMERE CAPITAL, conseil en gestion de patrimoine" fill priority sizes="(min-width: 1024px) 520px, 100vw" className="object-cover" />
+              <Image src="/hero.jpg" alt="HEMERE CAPITAL, conseil en gestion de patrimoine" fill priority sizes="(min-width: 1024px) 520px, 100vw" className="object-cover" />
             </div>
           </FadeIn>
         </div>

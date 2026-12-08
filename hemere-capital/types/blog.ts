@@ -19,6 +19,7 @@ export interface BlogPost {
   title: string;
   slug: string;
   excerpt: string | null;
+  theme?: string | null;
   content: string;
   status: "draft" | "published";
   published_at: string | null;

@@ -112,4 +112,18 @@ export const NAVIGATION: NavLink[] = [
   { name: "Blog", href: "/blog" },
 ];
 
-export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost").replace(/\/$/, "");
+/** Photos (dossier public/) associées aux pages, par slug. */
+export const PAGE_IMAGES: Record<string, string> = {
+  "assurance-vie": "/solutions/assurance-vie.jpg",
+  "assurance-vie-luxembourgeoise": "/a-vie-paysage.jpg",
+  "contrat-de-capitalisation": "/solutions/contrat-capitalisation.jpg",
+  "plan-epargne-retraite": "/solutions/plan-epargne-retraite.jpg",
+  "compte-titres": "/solutions/cto-pea.jpg",
+  "pea-et-pea-pme": "/solutions/cto-pea.jpg",
+  "scpi-et-opci": "/scpi.jpg",
+  "bois-forets-et-vignobles": "/solutions/bois-forets-vignobles.jpg",
+  "prevoyance-individuelle": "/solutions/prevoyance.jpg",
+  "sante-individuelle": "/solutions/mutuelle-sante.jpg",
+  "transmission-de-votre-patrimoine": "/transmission-patrimoniale.avif",
+};
+

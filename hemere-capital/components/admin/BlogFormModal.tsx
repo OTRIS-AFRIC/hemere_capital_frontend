@@ -7,6 +7,7 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { blogService } from "@/services/blogService"
 import { Media } from "@/types/blog"
+import { BLOG_THEMES } from "@/lib/blog"
 
 interface BlogFormModalProps {
     isOpen: boolean
@@ -27,6 +28,7 @@ export function BlogFormModal({ isOpen, onClose, postId, onSuccess }: BlogFormMo
     const [title, setTitle] = React.useState("")
     const [slug, setSlug] = React.useState("")
     const [excerpt, setExcerpt] = React.useState("")
+    const [theme, setTheme] = React.useState("")
     const [content, setContent] = React.useState("")
     const [status, setStatus] = React.useState<"draft" | "published">("draft")
     const [publishedAt, setPublishedAt] = React.useState("")
@@ -46,6 +48,7 @@ export function BlogFormModal({ isOpen, onClose, postId, onSuccess }: BlogFormMo
                 setTitle(post.title)
                 setSlug(post.slug)
                 setExcerpt(post.excerpt || "")
+                setTheme(post.theme || "")
                 setContent(post.content)
                 setStatus(post.status)
                 setPublishedAt(post.published_at ? post.published_at.substring(0, 16) : "")
@@ -58,6 +61,7 @@ export function BlogFormModal({ isOpen, onClose, postId, onSuccess }: BlogFormMo
             setTitle("")
             setSlug("")
             setExcerpt("")
+            setTheme("")
             setContent("")
             setStatus("draft")
             setPublishedAt("")
@@ -86,6 +90,7 @@ export function BlogFormModal({ isOpen, onClose, postId, onSuccess }: BlogFormMo
         formData.append("title", title)
         formData.append("slug", slug)
         formData.append("excerpt", excerpt)
+        formData.append("theme", theme)
         formData.append("content", content)
         formData.append("status", status)
         if (publishedAt) formData.append("published_at", new Date(publishedAt).toISOString())
@@ -153,6 +158,14 @@ export function BlogFormModal({ isOpen, onClose, postId, onSuccess }: BlogFormMo
                     <div className="space-y-1.5">
                         <Label htmlFor="excerpt" className="text-[10px] font-bold uppercase tracking-wider text-zinc-500">Accroche / Extrait</Label>
                         <Input id="excerpt" value={excerpt} onChange={(e) => setExcerpt(e.target.value)} className="h-10 text-sm" />
+                    </div>
+
+                    <div className="space-y-1.5">
+                        <Label htmlFor="theme" className="text-[10px] font-bold uppercase tracking-wider text-zinc-500">Thème</Label>
+                        <select id="theme" value={theme} onChange={(e) => setTheme(e.target.value)} className="w-full h-10 text-sm border border-gray-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 rounded-lg px-2">
+                            <option value="">Aucun thème</option>
+                            {BLOG_THEMES.map((t) => <option key={t} value={t}>{t}</option>)}
+                        </select>
                     </div>
 
                     <div className="space-y-1.5">

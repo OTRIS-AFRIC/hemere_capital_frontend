@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Eye, Handshake, ShieldCheck } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
@@ -70,9 +71,14 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-7xl gap-16 lg:grid-cols-12">
           <FadeIn className="lg:col-span-4">
             <Eyebrow light>Une vision, un engagement</Eyebrow>
-            {/* Emplacement photo du fondateur : remplacer par <Image src="/emmanuel-sale.jpg" … /> */}
-            <div className="flex aspect-[4/5] w-full max-w-sm items-center justify-center rounded-2xl border border-brand-yellow/30 bg-brand-blue-main">
-              <span className="font-accent text-7xl text-brand-yellow">ES</span>
+            <div className="relative aspect-[4/5] w-full max-w-sm overflow-hidden rounded-2xl border border-brand-yellow/30">
+              <Image
+                src="/Photo3 .JPG"
+                alt="Emmanuel SALÉ, Directeur Général & Fondateur de HEMERE CAPITAL"
+                fill
+                sizes="(min-width: 1024px) 384px, 100vw"
+                className="object-cover"
+              />
             </div>
             <p className="mt-6 max-w-sm font-accent text-lg leading-relaxed text-brand-yellow/90">
               « Le plus difficile, c&apos;est de décider d&apos;agir. Le reste ne tient qu&apos;à la persévérance. »

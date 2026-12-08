@@ -5,7 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
 import { DetailContent, Prose } from "@/components/site/DetailContent";
-import { content, getCategory, getProduct } from "@/lib/site";
+import { content, getCategory, getProduct, PAGE_IMAGES } from "@/lib/site";
 
 type Props = { params: Promise<{ categorie: string; produit: string }> };
 
@@ -34,6 +34,7 @@ export default async function ProductPage({ params }: Props) {
       <PageHero
         eyebrow={page.name}
         title={page.title ?? page.name}
+        image={PAGE_IMAGES[page.slug]}
         crumbs={[
           { name: "Nos solutions", href: "/nos-solutions" },
           { name: cat.name, href: `/nos-solutions/${cat.slug}` },

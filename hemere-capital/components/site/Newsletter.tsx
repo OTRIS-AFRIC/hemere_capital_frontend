@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { API_URL } from "@/lib/site";
+import { API_URL } from "@/lib/api";
 
 export function Newsletter() {
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
@@ -12,7 +12,7 @@ export function Newsletter() {
     const email = String(new FormData(e.currentTarget).get("email") ?? "");
     setState("sending");
     try {
-      const res = await fetch(`${API_URL}/api/newsletter/subscribe`, {
+      const res = await fetch(`${API_URL}/newsletter/subscribe`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({ email, consent: true }),

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { API_URL } from "@/lib/site";
+import { API_URL } from "@/lib/api";
 
 export function UnsubscribeNewsletter({ token }: { token: string }) {
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
@@ -9,7 +9,7 @@ export function UnsubscribeNewsletter({ token }: { token: string }) {
   async function unsubscribe() {
     setState("sending");
     try {
-      const res = await fetch(`${API_URL}/api/newsletter/unsubscribe`, {
+      const res = await fetch(`${API_URL}/newsletter/unsubscribe`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({ token }),

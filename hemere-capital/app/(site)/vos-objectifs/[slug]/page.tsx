@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
 import { DetailContent, Prose } from "@/components/site/DetailContent";
-import { content, getObjectif } from "@/lib/site";
+import { content, getObjectif, PAGE_IMAGES } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -30,6 +30,7 @@ export default async function ObjectifPage({ params }: Props) {
         eyebrow="Vos objectifs"
         title={page.name}
         tagline={page.tagline}
+        image={PAGE_IMAGES[page.slug]}
         crumbs={[{ name: "Vos objectifs", href: "/vos-objectifs" }, { name: page.name }]}
       />
       <Prose>

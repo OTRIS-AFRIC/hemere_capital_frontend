@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { CheckCircle2, Loader2, Send } from "lucide-react";
-import { API_URL } from "@/lib/site";
+import { API_URL } from "@/lib/api";
 import { cn } from "@/lib/utils";
 
 const SITUATIONS = ["Chef d'entreprise ou dirigeant", "Profession libérale", "Cadre ou salarié", "Retraité", "Résident à l'étranger", "Autre"];
@@ -50,7 +50,7 @@ export function ContactForm() {
 
     setStatus({ kind: "sending" });
     try {
-      const res = await fetch(`${API_URL}/api/contact-messages`, {
+      const res = await fetch(`${API_URL}/contact-messages`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(payload),

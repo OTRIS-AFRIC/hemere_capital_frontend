@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { FadeIn } from "@/components/motion/FadeIn";
@@ -9,14 +10,23 @@ export function PageHero({
   title,
   tagline,
   crumbs = [],
+  image,
 }: {
   eyebrow?: string;
   title: string;
   tagline?: string;
   crumbs?: Crumb[];
+  /** Photo de fond (chemin dans public/), assombrie pour la lisibilité du titre. */
+  image?: string;
 }) {
   return (
     <section className="relative overflow-hidden bg-brand-blue-deep px-4 pt-40 pb-20 md:px-8 lg:px-page lg:pt-48 lg:pb-28">
+      {image && (
+        <>
+          <Image src={image} alt="" fill priority sizes="100vw" className="object-cover" />
+          <div className="absolute inset-0 bg-brand-blue-deep/80" />
+        </>
+      )}
       {/* Bande stylisée (décor) */}
       <div className="pointer-events-none absolute top-1/2 -right-20 h-40 w-[60%] -translate-y-1/2 -rotate-6 bg-brand-yellow/5" />
       <div className="relative mx-auto max-w-7xl">
