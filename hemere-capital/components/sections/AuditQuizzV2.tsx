@@ -109,6 +109,7 @@ const steps: Step[] = [
   }
 ];
 
+
 export function AuditQuizzV2() {
   const [currentStep, setCurrentStep] = useState(0);
   const [formData, setFormData] = useState<Record<string, string>>({});
@@ -152,7 +153,7 @@ export function AuditQuizzV2() {
         <div className=" overflow-hidden flex flex-col lg:flex-row min-h-[650px]">
 
           {/* Left Side: Sidebar Context (Fixed width on desktop) */}
-          <div className="lg:w-[380px] p-10 lg:p-14 flex flex-col justify-between">
+          <div className="lg:w-[380px] p-10 lg:p-14 flex flex-col justify-between bg-white">
             <div className="space-y-8">
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
@@ -160,16 +161,12 @@ export function AuditQuizzV2() {
                 className="space-y-4"
               >
                 <div className="w-12 h-1 bg-brand-yellow rounded-full" />
-                <h2 className="text-3xl lg:text-4xl font-bold text-white leading-tight">
-                  Votre <span className="text-brand-yellow font-accent italic font-normal">Audit</span> personnalisé.
+                <h2 className="text-3xl lg:text-4xl font-bold text-black leading-tight">
+                  Votre audit personnalisé.
                 </h2>
-                <p className="text-white/40 text-sm lg:text-base leading-relaxed">
+                <p className="text-black text-sm lg:text-base leading-relaxed">
                   {/* Répondez à quelques questions pour définir votre stratégie d'investissement. */}
-                  Vous souhaitez découvrir en quoi
-                  je peux vous accompagner dans le développement de votre patrimoine,
-                  l'optimisation de votre fiscalité ou la définition de la meilleure
-                  stratégie d'investissement en fonction de votre profil ?
-                  Répondez simplement à ce quizz.
+                  Vous souhaitez découvrir en quoi je peux vous accompagner dans le développement de votre patrimoine, l'optimisation de votre fiscalité ou la définition de la meilleure stratégie d'investissement en fonction de votre profil ? Répondez simplement à ce quizz.
                 </p>
               </motion.div>
             </div>
@@ -177,7 +174,7 @@ export function AuditQuizzV2() {
             {/* Progress indicator */}
             <div className="mt-12 lg:mt-0">
               <div className="flex justify-between items-end mb-4">
-                <span className="text-[12px] font-bold text-white/30 uppercase">Progression</span>
+                <span className="text-[12px] font-bold text-black uppercase">Progression</span>
                 <span className="text-brand-yellow font-bold text-sm tracking-widest">{Math.round(progress)}%</span>
               </div>
               <Progress value={progress} className="h-1 bg-white/10" indicatorClassName="bg-brand-yellow" />
@@ -185,14 +182,14 @@ export function AuditQuizzV2() {
                 <button
                   onClick={handleBack}
                   className={cn(
-                    "flex items-center text-sm font-bold text-white/20 hover:text-white uppercase transition-all",
+                    "flex items-center text-sm font-bold text-black hover:text-black uppercase transition-all",
                     currentStep === 0 && "opacity-0 pointer-events-none"
                   )}
                 >
                   <ChevronLeft className="w-4 h-4 mr-2" />
                   Retour
                 </button>
-                <span className="text-[12px] font-bold text-white/20 uppercase">Étape {currentStep + 1} / {steps.length}</span>
+                <span className="text-[12px] font-bold text-black uppercase">Étape {currentStep + 1} / {steps.length}</span>
               </div>
             </div>
           </div>

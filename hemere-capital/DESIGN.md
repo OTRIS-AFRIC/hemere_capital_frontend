@@ -1,4 +1,4 @@
-# Design System Complet — Hemere Capital
+# Design System Complet - Hemere Capital
 
 ## 1. Fondations du design
 

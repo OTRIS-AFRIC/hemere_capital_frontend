@@ -1,0 +1,1385 @@
+{
+  "objectifs": [
+    {
+      "blocks": [],
+      "tagline": "Un patrimoine cohérent se construit avec méthode, discernement et constance.",
+      "intro": "Immobilier, placements financiers, parts de société, épargne salariale : vos actifs se sont le plus souvent constitués au fil des opportunités et des étapes de votre parcours, sans toujours répondre à une vision d'ensemble. Nous commençons par en dresser un état des lieux complet, puis nous les analysons avec vous dans leur globalité : équilibre entre les classes d'actifs, liquidité, fiscalité, mode de détention, exposition aux risques et adéquation avec vos objectifs. Sur cette base, nous vous proposons des ajustements hiérarchisés et argumentés, en vous présentant pour chacun ses avantages, ses contraintes et ses coûts. Notre approche s'inscrit dans le temps : elle vise à renforcer la cohérence d'ensemble de votre patrimoine, à maîtriser les risques auxquels il est exposé et à préparer son évolution, en tenant compte de votre situation familiale et professionnelle. Lors de nos rendez-vous de suivi, nous réexaminons cette organisation avec vous afin qu'elle demeure alignée sur vos projets.",
+      "interventions": [
+        "le bilan et l'audit patrimonial",
+        "l'allocation d'actifs",
+        "la diversification de vos placements",
+        "l'organisation de la détention de vos actifs (détention directe, démembrement, société civile)",
+        "les arbitrages et le suivi dans la durée"
+      ],
+      "slug": "votre-patrimoine",
+      "name": "Votre patrimoine"
+    },
+    {
+      "blocks": [],
+      "tagline": "Une fiscalité maîtrisée se construit dans la durée, pas dans l'urgence de fin d'année.",
+      "intro": "Impôt sur le revenu, prélèvements sociaux, impôt sur la fortune immobilière, impôt sur les sociétés : votre imposition dépend de vos revenus, de la composition de votre patrimoine et de la manière dont il est détenu. Mal anticipée, elle pèse durablement sur le rendement de vos placements. Nous l'analysons avec vous dans son ensemble afin d'identifier, parmi les leviers prévus par la loi, ceux qui correspondent réellement à votre situation. Chaque avantage fiscal a une contrepartie (durée de détention, risque, disponibilité réduite de l'épargne) : nous vous la présentons avant toute décision. Notre approche ne recherche pas l'économie d'impôt à tout prix ; elle vise une fiscalité cohérente avec vos objectifs, stable dans le temps et conforme, que nous réexaminons à chaque loi de finances.",
+      "interventions": [
+        "l'analyse de votre imposition (impôt sur le revenu, prélèvements sociaux, IFI)",
+        "la fiscalité de vos revenus fonciers et de vos placements",
+        "l'articulation entre rémunération, dividendes et fiscalité de votre société",
+        "le choix des dispositifs d'investissement prévus par la loi",
+        "la cohérence fiscale de vos opérations d'acquisition, de cession ou de donation"
+      ],
+      "slug": "votre-fiscalite",
+      "name": "Votre fiscalité"
+    },
+    {
+      "blocks": [],
+      "tagline": "Des revenus réguliers se construisent en choisissant le niveau de risque et de disponibilité que vous acceptez.",
+      "intro": "Compléter une pension, financer les études d'un enfant, aider un proche ou maintenir votre niveau de vie : le besoin de revenus complémentaires prend des formes différentes selon votre situation. Il suppose d'organiser une partie de votre capital pour qu'elle produise des flux réguliers. Loyers d'un bien détenu en direct, revenus de parts de SCPI, rachats partiels sur un contrat d'assurance-vie, placements de distribution : chaque solution présente un équilibre propre entre rendement attendu, risque, liquidité et fiscalité. Nous les étudions avec vous au regard de votre horizon et de votre imposition, car un revenu se mesure après impôt. Nous vous présentons clairement les risques associés, notamment l'absence de garantie sur les revenus et sur le capital pour certains supports, puis nous vérifions dans la durée que la solution retenue répond toujours à votre besoin.",
+      "interventions": [
+        "la définition de votre besoin de revenus et de son calendrier",
+        "l'investissement locatif, en location nue ou meublée",
+        "les SCPI et autres supports immobiliers",
+        "les rachats partiels programmés sur assurance-vie ou contrat de capitalisation",
+        "le choix du régime fiscal des revenus perçus"
+      ],
+      "slug": "vos-revenus-complementaires",
+      "name": "Vos revenus complémentaires"
+    },
+    {
+      "blocks": [],
+      "tagline": "Votre patrimoine a d'abord vocation à protéger ceux qui comptent pour vous.",
+      "intro": "Mariage ou PACS, naissance, recomposition familiale, séparation, disparition d'un proche : chaque étape de votre vie modifie la situation de votre famille et la manière dont votre patrimoine la protège. Nous examinons avec vous votre régime matrimonial, la protection de votre conjoint ou partenaire, celle de vos enfants et, le cas échéant, d'un proche plus vulnérable. Nous mesurons ensuite les conséquences d'un décès ou d'une incapacité sur les revenus et le cadre de vie de votre foyer, puis nous mettons en place les protections juridiques et financières adaptées. Nous travaillons en lien avec votre notaire et, si nécessaire, votre avocat, afin que chaque décision soit correctement formalisée et revue à chaque évolution de votre situation familiale.",
+      "interventions": [
+        "l'analyse de votre régime matrimonial",
+        "la protection du conjoint, du partenaire et des enfants",
+        "la prévoyance (décès, incapacité, invalidité)",
+        "le choix et la rédaction des clauses bénéficiaires de vos contrats d'assurance-vie",
+        "la protection d'un proche vulnérable",
+        "le mandat de protection future"
+      ],
+      "slug": "votre-famille",
+      "name": "Votre famille"
+    },
+    {
+      "blocks": [],
+      "tagline": "Donner à chacun de vos projets sa juste place dans votre patrimoine.",
+      "intro": "Acquérir votre résidence principale ou secondaire, investir dans l'immobilier, créer, reprendre ou développer une entreprise : un projet important engage souvent votre patrimoine pour de nombreuses années. Avant que vous ne décidiez, nous évaluons avec vous votre capacité de financement, l'équilibre entre apport et emprunt, et l'effet de l'opération sur votre patrimoine, votre fiscalité et la protection de vos proches. Si vous êtes dirigeant ou exercez en libéral, nous étudions aussi l'organisation de la détention de votre activité et la frontière entre patrimoine privé et professionnel. Lorsque votre projet appelle un financement, nous pouvons rechercher pour vous des conditions de crédit auprès d'établissements partenaires. Vous avancez ainsi avec un plan clair, du premier chiffrage à la réalisation.",
+      "interventions": [
+        "l'étude de faisabilité et de financement de vos projets",
+        "le courtage en crédit immobilier",
+        "l'acquisition de votre résidence principale ou secondaire",
+        "la création, la reprise ou le développement de votre entreprise",
+        "l'organisation de la détention (société holding, société civile)",
+        "le réemploi des capitaux issus d'une cession"
+      ],
+      "slug": "vos-projets",
+      "name": "Vos projets"
+    },
+    {
+      "blocks": [],
+      "tagline": "Votre niveau de vie à la retraite se prépare bien avant votre dernière année d'activité.",
+      "intro": "Le passage à la retraite s'accompagne le plus souvent d'une baisse de revenus, plus marquée pour les dirigeants, les professions libérales et les cadres dont la rémunération dépasse les plafonds des régimes obligatoires. Nous estimons d'abord vos droits à partir de votre relevé de carrière, puis nous mesurons l'écart entre ces revenus futurs et le niveau de vie que vous souhaitez conserver. Sur cette base, nous construisons avec vous un capital dédié, constitué progressivement, dans les enveloppes adaptées à votre fiscalité, à votre horizon et à votre besoin de disponibilité. Nous préparons aussi la transition elle-même : date de départ, rachat de trimestres, cumul emploi - retraite, sortie en capital ou en rente. Vous abordez ainsi cette étape avec une vision claire de vos ressources.",
+      "interventions": [
+        "l'estimation de vos droits et de votre futur revenu",
+        "le plan d'épargne retraite (PER)",
+        "l'assurance-vie et les autres enveloppes de long terme",
+        "l'opportunité d'un rachat de trimestres",
+        "le calendrier de départ et les modalités de sortie (capital, rente, retraite progressive)",
+        "l'organisation de vos revenus une fois à la retraite"
+      ],
+      "slug": "votre-retraite",
+      "name": "Votre retraite"
+    },
+    {
+      "blocks": [],
+      "tagline": "Transmettre selon vos volontés, au moment que vous choisissez.",
+      "intro": "Organiser à l'avance la transmission de votre patrimoine, privé comme professionnel, permet de respecter vos volontés, de préserver l'équilibre entre vos héritiers et d'en maîtriser le coût fiscal. Nous analysons avec vous la composition de votre patrimoine, votre situation familiale et les conséquences civiles et fiscales d'une succession non préparée. Donations, démembrement de propriété, assurance-vie, transmission de l'entreprise familiale : les outils sont nombreux, et l'ordre dans lequel on les met en œuvre compte autant que leur choix. Nous construisons avec vous une stratégie progressive, en lien avec votre notaire, afin que chaque étape soit correctement formalisée et que vous gardiez la maîtrise du calendrier.",
+      "interventions": [
+        "l'estimation indicative des droits de succession",
+        "les donations et donations - partages",
+        "le démembrement de propriété",
+        "la transmission par l'assurance-vie",
+        "la transmission de l'entreprise",
+        "la coordination avec votre notaire"
+      ],
+      "slug": "transmission-de-votre-patrimoine",
+      "name": "La transmission de votre patrimoine"
+    }
+  ],
+  "focus": {
+    "dirigeants": {
+      "blocks": [
+        {
+          "title": "Structurer la détention de votre activité",
+          "text": "Détention en direct, société holding, société civile : le mode de détention de votre entreprise et de votre immobilier professionnel influence la fiscalité de vos revenus, la protection de vos biens et les conditions d'une future cession. Nous étudions avec vous l'organisation adaptée à votre situation et à vos projets."
+        },
+        {
+          "title": "Organiser votre rémunération",
+          "text": "Salaire, dividendes, épargne salariale, retraite d'entreprise : chaque mode de rémunération obéit à une fiscalité et à des cotisations sociales propres, et ouvre des droits différents. Nous recherchons avec vous l'équilibre entre revenu disponible aujourd'hui, protection sociale et constitution d'un patrimoine personnel."
+        },
+        {
+          "title": "Protéger le dirigeant et l'entreprise",
+          "text": "Un arrêt de travail, une invalidité ou un décès peuvent fragiliser à la fois votre foyer et votre société. Nous examinons votre couverture actuelle, puis vous proposons les garanties de prévoyance adaptées, ainsi que les solutions qui protègent l'entreprise et vos associés."
+        },
+        {
+          "title": "Préparer la cession ou la transmission",
+          "text": "Une cession se prépare plusieurs années à l'avance. Nous vous accompagnons dans l'anticipation de l'opération, l'analyse de ses conséquences fiscales, le choix des régimes prévus par la loi et, le cas échéant, la transmission à vos enfants ou à vos collaborateurs."
+        },
+        {
+          "title": "Réinvestir le produit de la cession",
+          "text": "Une fois l'opération réalisée, nous construisons avec vous une stratégie de réemploi des capitaux, cohérente avec vos nouveaux objectifs de revenus, de diversification et de transmission."
+        }
+      ],
+      "tagline": "Votre entreprise et votre patrimoine avancent ensemble ; leur stratégie aussi.",
+      "intro": "Chef d'entreprise, associé ou professionnel libéral, vous consacrez l'essentiel de votre énergie au développement de votre activité. Votre patrimoine personnel en dépend souvent largement, et vos décisions professionnelles ont des conséquences directes sur votre fiscalité, votre protection et celle de vos proches. Nous vous aidons à construire une stratégie qui relie ces deux dimensions, à chaque étape de votre parcours, en lien avec votre expert-comptable et votre avocat.",
+      "interventions": [
+        "l'organisation de la détention (société holding, société civile)",
+        "l'arbitrage entre rémunération et dividendes",
+        "l'épargne salariale et la retraite d'entreprise",
+        "la prévoyance du dirigeant et l'assurance homme-clé",
+        "la préparation de la cession et de la transmission de l'entreprise",
+        "le réemploi des capitaux issus d'une cession"
+      ]
+    },
+    "luxembourg": {
+      "blocks": [
+        {
+          "title": "Un cadre de protection spécifique",
+          "text": "Les contrats luxembourgeois reposent sur un dispositif appelé « triangle de sécurité » : les actifs du contrat sont déposés auprès d'une banque dépositaire agréée, distincte de l'assureur, sous le contrôle du Commissariat aux assurances (CAA). En cas de défaillance de l'assureur, les souscripteurs bénéficient en outre d'un rang de créancier privilégié sur ces actifs."
+        },
+        {
+          "title": "Une architecture ouverte",
+          "text": "Selon les contrats, vous accédez à un large éventail de supports : fonds d'investissement, gestion sous mandat, fonds internes dédiés ou collectifs, avec la possibilité d'investir en plusieurs devises."
+        },
+        {
+          "title": "Une solution adaptée à la mobilité",
+          "text": "Pour un résident français, le contrat luxembourgeois suit les règles fiscales françaises de l'assurance-vie. En cas de changement de résidence, il relève en principe de la fiscalité de votre nouveau pays, ce qui en fait un outil adapté aux familles internationales et aux expatriés."
+        },
+        {
+          "title": "Une solution de transmission",
+          "text": "Comme un contrat français, le contrat luxembourgeois permet de transmettre un capital aux bénéficiaires de votre choix, grâce à une clause bénéficiaire rédigée selon vos volontés."
+        }
+      ],
+      "tagline": "Un cadre reconnu pour structurer et protéger votre patrimoine financier.",
+      "intro": "Le Luxembourg est l'une des principales places européennes de l'assurance-vie et de la capitalisation. Les contrats qui y sont souscrits offrent un cadre de protection spécifique, un large choix de supports d'investissement et une souplesse appréciée des familles dont la situation évolue, notamment en cas de mobilité internationale. Nous étudions avec vous si ces solutions répondent à vos objectifs, puis nous vous accompagnons dans leur mise en place et leur suivi.",
+      "warning": "Ces contrats s'adressent généralement à des investisseurs disposant d'un patrimoine financier significatif, les montants d'accès variant selon les assureurs. Les supports en unités de compte présentent un risque de perte en capital. Un contrat souscrit à l'étranger doit être déclaré chaque année à l'administration fiscale. Son régime fiscal évolue avec les lois de finances successives : nous en vérifions avec vous les règles en vigueur avant toute souscription.",
+      "interventions": [
+        "l'assurance-vie luxembourgeoise",
+        "les contrats de capitalisation luxembourgeois",
+        "les fonds internes dédiés et la gestion sous mandat",
+        "la diversification internationale de vos placements",
+        "la structuration de vos investissements",
+        "la sélection des assureurs et des solutions adaptées à votre situation"
+      ]
+    }
+  },
+  "solutions": [
+    {
+      "cards": [
+        {
+          "label": "Assurance-vie",
+          "text": "une enveloppe souple qui permet d'investir sur des supports en euros et en unités de compte, de disposer de votre épargne à tout moment et de transmettre un capital aux bénéficiaires de votre choix, dans un cadre fiscal spécifique. Les unités de compte présentent un risque de perte en capital.",
+          "slug": "assurance-vie"
+        },
+        {
+          "label": "Assurance-vie luxembourgeoise",
+          "text": "un contrat qui associe un cadre de protection spécifique, un large choix de supports d'investissement et une adaptation à la mobilité internationale.",
+          "slug": "assurance-vie-luxembourgeoise"
+        },
+        {
+          "label": "Contrat de capitalisation",
+          "text": "une enveloppe d'épargne de long terme, proche de l'assurance-vie, qui ne dépend pas de la vie de l'assuré. Elle peut être souscrite par une société et transmise de votre vivant, notamment par donation.",
+          "slug": "contrat-de-capitalisation"
+        },
+        {
+          "label": "Plan d'épargne retraite (PER)",
+          "text": "une épargne dédiée à la retraite, dont les versements peuvent être déductibles de vos revenus imposables dans certaines limites. Les sommes sont en principe disponibles au départ à la retraite, sauf cas de déblocage anticipé prévus par la loi.",
+          "slug": "plan-epargne-retraite"
+        },
+        {
+          "label": "Compte-titres",
+          "text": "un compte sans plafond de versement qui permet de détenir en direct des actions, des obligations et des fonds d'investissement. Les gains relèvent de la fiscalité de droit commun et la valeur des titres évolue avec les marchés.",
+          "slug": "compte-titres"
+        },
+        {
+          "label": "PEA et PEA-PME",
+          "text": "des enveloppes dédiées aux actions d'entreprises européennes, et pour la seconde aux PME et ETI, dont les gains sont exonérés d'impôt sur le revenu après une durée de détention minimale, hors prélèvements sociaux. Investies en actions, elles comportent un risque de perte en capital.",
+          "slug": "pea-et-pea-pme"
+        },
+        {
+          "label": "Produits structurés",
+          "text": "des placements dont le mécanisme de rendement et le niveau de risque sont définis dès l'origine, en fonction de l'évolution d'un ou plusieurs actifs de référence. Ils comportent un risque de perte en capital et un risque lié à l'émetteur, et s'adressent à des investisseurs qui en comprennent le fonctionnement.",
+          "slug": "produits-structures"
+        },
+        {
+          "label": "Gestion sous mandat",
+          "text": "vous confiez la gestion de vos actifs financiers à un gérant professionnel, selon des objectifs et un profil de risque définis avec vous ; nous en assurons le suivi à vos côtés, lors de rendez-vous réguliers.",
+          "slug": "gestion-sous-mandat"
+        }
+      ],
+      "title": "Des placements choisis pour vos objectifs",
+      "intro": "Chaque placement répond à un objectif : faire fructifier une épargne, préparer votre retraite, compléter vos revenus, organiser une transmission ou alléger votre fiscalité. Le choix d'une solution dépend de cet objectif, de votre horizon et du niveau de risque que vous acceptez ; à la différence de liquidités, un placement n'est pas toujours disponible à tout moment. Nous définissons avec vous ces paramètres avant toute recommandation, puis nous sélectionnons les solutions adaptées auprès d'assureurs, de banques et de sociétés de gestion partenaires, après analyse de leurs frais, de leurs risques et de leur durée.",
+      "warning": "les performances passées ne préjugent pas des performances futures. Tout investissement comporte un risque de perte en capital. Certaines solutions sont soumises à des conditions d'éligibilité et à un engagement de durée.",
+      "slug": "placements-financiers",
+      "name": "Placements financiers",
+      "products": [
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement d'un contrat",
+              "text": "Un contrat d'assurance-vie réunit trois rôles : le souscripteur, qui ouvre le contrat et effectue les versements ; l'assuré, sur la tête duquel il repose, le plus souvent la même personne ; et le ou les bénéficiaires, qui recevront le capital au décès de l'assuré. Les versements peuvent être libres ou programmés. Les gains restent capitalisés au sein du contrat et ne sont imposés qu'en cas de retrait."
+            },
+            {
+              "title": "Deux familles de supports",
+              "items": [
+                {
+                  "label": "Le fonds en euros",
+                  "text": "investi principalement en obligations, il offre une garantie du capital apportée par l'assureur, hors frais. Les intérêts sont en principe acquis chaque année. Son rendement n'est pas garanti dans le temps et dépend de la gestion de l'assureur."
+                },
+                {
+                  "label": "Les unités de compte",
+                  "text": "elles donnent accès à l'ensemble des classes d'actifs, actions, obligations, immobilier (SCPI, SCI, OPCI), capital-investissement ou produits structurés. Elles offrent un potentiel de performance supérieur sur le long terme, en contrepartie d'un risque de perte en capital, la valeur des supports fluctuant avec les marchés."
+                }
+              ],
+              "after": [
+                "La répartition entre ces deux familles est définie selon vos objectifs, votre horizon de placement et votre profil d'investisseur, et peut être ajustée à tout moment par des arbitrages."
+              ]
+            },
+            {
+              "title": "Trois modes de gestion",
+              "items": [
+                {
+                  "label": "La gestion libre",
+                  "text": "vous choisissez vous-même vos supports et décidez de vos arbitrages, avec nos recommandations."
+                },
+                {
+                  "label": "La gestion pilotée",
+                  "text": "votre épargne est confiée à un profil de gestion (prudent, équilibré, dynamique) qui fait évoluer l'allocation selon un cadre défini."
+                },
+                {
+                  "label": "La gestion sous mandat",
+                  "text": "un gérant professionnel gère votre contrat selon des orientations et un profil de risque convenus avec vous ; nous en assurons le suivi à vos côtés."
+                }
+              ]
+            },
+            {
+              "title": "Une épargne disponible",
+              "text": "Contrairement à une idée répandue, l'épargne placée en assurance-vie n'est pas bloquée. Vous pouvez effectuer à tout moment un rachat partiel ou total, ou mettre en place des rachats programmés pour percevoir des revenus réguliers. L'avance, prêt consenti par l'assureur sur la base de l'épargne du contrat, permet aussi de disposer de liquidités sans procéder à un rachat ; elle doit être remboursée."
+            },
+            {
+              "title": "Une fiscalité allégée dans la durée",
+              "text": "Lors d'un rachat, seule la part de gains comprise dans le montant retiré est imposable, le capital versé ne l'étant pas. Après huit ans de détention, ces gains bénéficient d'un abattement annuel et d'un régime d'imposition plus favorable. Le régime applicable dépend de la date des versements, de la durée du contrat, du montant des gains et de votre résidence fiscale : c'est pourquoi le calendrier et le montant des rachats méritent d'être étudiés avec soin."
+            },
+            {
+              "title": "Un outil de transmission",
+              "text": "Au décès de l'assuré, le capital est versé aux bénéficiaires désignés selon des règles propres à l'assurance-vie, distinctes de celles de la succession. Pour les versements effectués avant 70 ans, chaque bénéficiaire profite d'un abattement qui lui est propre ; pour les versements effectués après 70 ans, les gains sont exonérés et un abattement global s'applique au capital versé. Ces montants sont fixés par la loi de finances : nous vous indiquons les règles en vigueur lors de chaque rendez-vous. Le conjoint marié ou le partenaire de PACS bénéficiaire est exonéré. Ces règles font de l'assurance-vie un outil privilégié pour transmettre, y compris à des personnes extérieures à la famille."
+            },
+            {
+              "title": "La clause bénéficiaire",
+              "text": "C'est elle qui détermine à qui reviendra le capital, et dans quelles proportions. Une clause standard ne correspond pas toujours à votre situation : nous vous aidons à rédiger une clause sur mesure, qu'il s'agisse de protéger votre conjoint, d'équilibrer la transmission entre vos enfants, de prévoir un démembrement entre usufruitier et nus-propriétaires ou de gratifier une personne en particulier. Nous la réexaminons avec vous à chaque évolution de votre situation familiale."
+            }
+          ],
+          "title": "L'assurance-vie, au cœur de votre stratégie patrimoniale",
+          "intro": "L'assurance-vie est l'un des modes de détention de patrimoine les plus utilisés en France, et pour cause : une même enveloppe permet de faire fructifier une épargne, de la rendre disponible à tout moment, de compléter des revenus et de transmettre un capital aux personnes de votre choix, dans un cadre fiscal spécifique. Sa richesse tient aussi à sa complexité : choix du contrat, des supports, du mode de gestion, rédaction de la clause bénéficiaire. Nous vous accompagnons dans chacune de ces décisions, puis dans le suivi de votre contrat au fil du temps.",
+          "forWhom": "L'assurance-vie s'adresse à toute personne souhaitant constituer ou valoriser une épargne à moyen ou long terme : préparer la retraite, financer un projet, compléter ses revenus ou organiser sa transmission. Un contrat peut être ouvert à tout âge, y compris au nom d'un enfant mineur, sous conditions. Le contrat de capitalisation, proche dans son fonctionnement, répond quant à lui aux besoins des personnes morales et de certaines stratégies de donation.",
+          "accompaniment": [
+            "l'analyse de vos objectifs, de votre horizon et de votre profil d'investisseur",
+            "la sélection du contrat, auprès d'assureurs français ou luxembourgeois, après comparaison des frais, des supports et des modes de gestion proposés",
+            "la construction de votre allocation entre fonds en euros et unités de compte",
+            "la rédaction de votre clause bénéficiaire",
+            "le suivi de votre contrat, les arbitrages et l'optimisation de vos rachats dans le temps"
+          ],
+          "warning": "Les supports en unités de compte présentent un risque de perte en capital ; l'assureur ne s'engage que sur le nombre d'unités de compte, et non sur leur valeur. Un contrat comporte des frais (sur versements, de gestion, d'arbitrage) qui pèsent sur sa performance. La fiscalité de l'assurance-vie peut évoluer. Les performances passées ne préjugent pas des performances futures.",
+          "slug": "assurance-vie",
+          "name": "Assurance-vie"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Dans quelles situations l'envisager ?",
+              "items": [
+                {
+                  "label": "Une allocation sur mesure",
+                  "text": "vous souhaitez accéder à des supports spécifiques, comme un fonds interne dédié ou un fonds d'assurance spécialisé."
+                },
+                {
+                  "label": "Plusieurs devises ou plusieurs pays",
+                  "text": "vos revenus, vos actifs ou vos projets se répartissent entre plusieurs monnaies ou plusieurs pays."
+                },
+                {
+                  "label": "Une transmission internationale",
+                  "text": "vos bénéficiaires résident dans différents pays, ou votre succession relève de plusieurs droits."
+                }
+              ]
+            },
+            {
+              "title": "Le triangle de sécurité",
+              "text": "Les actifs adossés aux contrats sont séparés du patrimoine propre de l'assureur et conservés auprès d'une banque dépositaire agréée, sous le contrôle du Commissariat aux assurances (CAA). En cas de défaillance de l'assureur, le souscripteur bénéficie en outre d'un « super-privilège » qui le place au premier rang des créanciers sur ces actifs. Ce dispositif protège contre la défaillance de l'assureur, non contre la baisse des marchés : sur les unités de compte, le risque de perte en capital demeure, et une indisponibilité temporaire des avoirs reste possible en cas de difficulté."
+            },
+            {
+              "title": "Un univers d'investissement élargi",
+              "text": "Selon le contrat, l'assureur et votre catégorie d'investisseur, le contrat peut accueillir des fonds externes, des fonds internes collectifs, un fonds interne dédié confié à un gérant, ou un fonds d'assurance spécialisé au sein duquel vous choisissez vous-même vos actifs. Les supports accessibles dépendent du montant investi et de votre patrimoine financier, selon les règles fixées par le CAA."
+            },
+            {
+              "title": "Une gestion multidevise",
+              "text": "La devise du contrat et celle des actifs peuvent différer, ce qui permet d'investir en dollar, en franc suisse ou en livre sterling, par exemple. Chaque opération de change a un coût, que nous intégrons à l'analyse."
+            },
+            {
+              "title": "Mobilité internationale",
+              "text": "En cas de changement de pays de résidence, le contrat relève en principe de la fiscalité du nouveau pays. Son maintien n'est toutefois pas automatique : pays de résidence acceptés par l'assureur, possibilité de nouveaux versements, supports autorisés et conséquences déclaratives doivent être vérifiés avant tout déménagement, en particulier vers les États-Unis."
+            }
+          ],
+          "title": "L'assurance-vie luxembourgeoise, un cadre pensé pour les patrimoines internationaux",
+          "intro": "Souscrit auprès d'un assureur établi au Luxembourg, ce contrat permet d'organiser une épargne et sa transmission dans un cadre de protection spécifique, avec un univers d'investissement élargi et une souplesse adaptée aux familles dont la vie se partage entre plusieurs pays. Il ne constitue pas pour autant un choix par défaut : selon votre projet, un contrat français peut suffire. Nous étudions avec vous ce que le contrat luxembourgeois vous apporte réellement avant toute recommandation.",
+          "warning": "Les montants d'accès sont plus élevés que pour un contrat français et varient selon l'assureur et le type de support. La souscription demande davantage de justificatifs, et certains contrats ne proposent pas de versements ou de rachats programmés. Les frais (contrat, banque dépositaire, change, transactions) doivent être comparés avec attention. Le régime fiscal de l'assurance-vie, y compris pour les contrats souscrits à l'étranger, est régulièrement ajusté par les lois de finances : nous vérifions avec vous les règles en vigueur avant toute souscription, puis tout au long de la vie de votre contrat. Les supports en unités de compte présentent un risque de perte en capital.",
+          "accompaniment": [
+            "l'analyse de votre situation, de vos objectifs et de votre éventuelle mobilité",
+            "la comparaison avec un contrat français, pour vérifier l'intérêt réel du contrat luxembourgeois",
+            "la sélection de l'assureur, du contrat et du mode de gestion",
+            "la constitution du dossier de souscription et la rédaction de la clause bénéficiaire",
+            "le suivi de votre contrat et son adaptation à l'évolution de votre situation"
+          ],
+          "slug": "assurance-vie-luxembourgeoise",
+          "name": "Assurance-vie luxembourgeoise"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Vous effectuez des versements, libres ou programmés, investis sur un fonds en euros et sur des unités de compte, avec les mêmes modes de gestion qu'un contrat d'assurance-vie : gestion libre, pilotée ou sous mandat. Le contrat ne comporte ni assuré ni bénéficiaire désigné : il appartient à son souscripteur et, à son décès, il fait partie de sa succession. Vous pouvez effectuer des rachats partiels ou totaux à tout moment."
+            },
+            {
+              "title": "Qui peut souscrire ?",
+              "text": "Les personnes physiques, mais aussi les personnes morales, comme une société holding ou une société civile qui souhaite placer une trésorerie excédentaire. Les sociétés soumises à l'impôt sur les sociétés relèvent de règles fiscales particulières, et certains contrats leur sont fermés : nous les vérifions avec vous en amont."
+            },
+            {
+              "title": "La fiscalité",
+              "text": "Lors d'un rachat, seule la part de gains comprise dans le montant retiré est imposable. Comme pour l'assurance-vie, le régime devient plus favorable après huit ans de détention. Le contrat conserve son antériorité fiscale lorsqu'il est transmis, par donation ou par succession."
+            },
+            {
+              "title": "Un outil de transmission anticipée",
+              "text": "Le contrat peut être donné de votre vivant, en pleine propriété ou en démembrement. Les droits sont calculés sur sa valeur au jour de la donation ; au décès, il entre dans la succession pour sa valeur à cette date. Associé à une donation de la nue-propriété, il permet par exemple de préparer la transmission d'un capital tout en conservant les revenus. En revanche, il ne bénéficie pas des abattements propres au capital décès de l'assurance-vie : les deux enveloppes sont souvent complémentaires."
+            }
+          ],
+          "title": "Le contrat de capitalisation, une enveloppe pensée pour durer et se transmettre",
+          "intro": "Proche de l'assurance-vie par ses supports et par sa fiscalité en cours de vie, le contrat de capitalisation s'en distingue sur un point essentiel : il ne prend pas fin au décès de son souscripteur. Cette particularité en fait un outil de transmission anticipée, mais aussi une solution de placement accessible aux sociétés. Nous étudions avec vous la place qu'il peut occuper à côté de vos autres enveloppes.",
+          "forWhom": "Le contrat de capitalisation s'adresse aux personnes qui souhaitent préparer une donation, à celles qui disposent déjà de contrats d'assurance-vie, ainsi qu'aux dirigeants qui cherchent à placer la trésorerie de leur société patrimoniale.",
+          "accompaniment": [
+            "l'analyse de vos objectifs et de la place du contrat dans votre stratégie patrimoniale et successorale",
+            "la sélection du contrat, auprès d'assureurs français ou luxembourgeois, et du mode de gestion",
+            "la construction de votre allocation entre fonds en euros et unités de compte",
+            "la coordination avec votre notaire pour les opérations de donation ou de démembrement",
+            "le suivi du contrat et des rachats dans le temps"
+          ],
+          "warning": "Les supports en unités de compte présentent un risque de perte en capital. Un contrat comporte des frais qui pèsent sur sa performance, et une détention d'au moins huit ans est recommandée. La fiscalité applicable peut évoluer.",
+          "slug": "contrat-de-capitalisation",
+          "name": "Contrat de capitalisation"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Trois formes de PER",
+              "items": [
+                {
+                  "label": "Le PER individuel",
+                  "text": "ouvert à titre personnel, quel que soit votre statut, auprès d'un assureur ou d'une banque."
+                },
+                {
+                  "label": "Le PER d'entreprise collectif",
+                  "text": "proposé par l'employeur à l'ensemble des salariés, il recueille notamment l'épargne salariale et l'abondement."
+                },
+                {
+                  "label": "Le PER obligatoire",
+                  "text": "mis en place par l'entreprise pour une catégorie de salariés, il est alimenté par des cotisations obligatoires."
+                }
+              ],
+              "after": [
+                "Les sommes peuvent être transférées d'un PER à l'autre, ce qui permet de regrouper votre épargne retraite au fil de votre parcours."
+              ]
+            },
+            {
+              "title": "Le fonctionnement",
+              "text": "Votre épargne est investie sur un fonds en euros et sur des unités de compte. Sauf choix contraire de votre part, elle est confiée à une gestion pilotée à horizon : la part des supports dynamiques est réduite progressivement à l'approche de la retraite, afin de sécuriser le capital constitué."
+            },
+            {
+              "title": "Une fiscalité à l'entrée",
+              "text": "Les versements volontaires sont déductibles de votre revenu imposable, dans une limite annuelle fixée par la loi, avec la possibilité d'utiliser les plafonds non consommés des années précédentes. Les travailleurs non salariés disposent d'un plafond spécifique. Vous pouvez aussi renoncer à cette déduction, ce qui allège la fiscalité à la sortie."
+            },
+            {
+              "title": "Une fiscalité à la sortie",
+              "text": "Au départ à la retraite, la part correspondant aux versements déduits est soumise à l'impôt sur le revenu, et les gains suivent le régime des revenus du capital. Le choix entre une sortie en capital, en rente ou en combinant les deux mérite d'être préparé plusieurs années à l'avance."
+            },
+            {
+              "title": "Une épargne bloquée jusqu'à la retraite",
+              "text": "Les sommes restent en principe indisponibles jusqu'à votre départ à la retraite. La loi prévoit toutefois des cas de déblocage anticipé : l'achat de votre résidence principale, ainsi que certains accidents de la vie, comme l'invalidité, le décès du conjoint ou du partenaire de PACS, la fin des droits à l'assurance chômage, le surendettement ou la cessation d'activité après une liquidation judiciaire. L'épargne issue de versements obligatoires est versée sous forme de rente."
+            },
+            {
+              "title": "En cas de décès",
+              "text": "Lorsque le PER prend la forme d'un contrat d'assurance, l'épargne est versée aux bénéficiaires que vous avez désignés, selon des règles proches de celles de l'assurance-vie. La clause bénéficiaire mérite donc la même attention."
+            }
+          ],
+          "title": "Le plan d'épargne retraite, préparer demain en allégeant votre fiscalité aujourd'hui",
+          "intro": "Le départ à la retraite s'accompagne le plus souvent d'une baisse de revenus, d'autant plus marquée pour les dirigeants et les professions libérales. Le plan d'épargne retraite permet de constituer un complément de revenus dans la durée, tout en réduisant votre impôt pendant votre vie active. Son intérêt dépend de votre taux d'imposition aujourd'hui et de celui que vous aurez à la retraite : c'est ce que nous évaluons avec vous avant de vous le recommander.",
+          "forWhom": "Le PER s'adresse en priorité aux personnes fortement imposées, aux dirigeants et aux professions libérales qui souhaitent compléter leurs droits à la retraite, ainsi qu'aux salariés qui disposent d'un plan d'entreprise.",
+          "accompaniment": [
+            "un bilan retraite, pour estimer vos droits et mesurer l'écart à combler",
+            "le calcul de l'intérêt fiscal du PER au regard de votre situation et de vos plafonds disponibles",
+            "la sélection du contrat et de son mode de gestion",
+            "le regroupement de vos anciens contrats retraite, lorsque c'est pertinent",
+            "la préparation de la sortie : calendrier, choix entre capital et rente, fiscalité"
+          ],
+          "warning": "L'épargne est en principe bloquée jusqu'à la retraite. Les supports en unités de compte présentent un risque de perte en capital. L'avantage fiscal à l'entrée se traduit par une imposition à la sortie. La fiscalité applicable peut évoluer.",
+          "slug": "plan-epargne-retraite",
+          "name": "Plan d'épargne retraite (PER)"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Ouvert auprès d'une banque ou d'un établissement teneur de compte, le compte-titres peut accueillir des actions et des obligations françaises ou étrangères, des fonds d'investissement, des fonds immobiliers ou des produits structurés. Il peut être détenu par une personne physique, à titre individuel ou en compte joint, en démembrement, ou par une société."
+            },
+            {
+              "title": "Une épargne disponible",
+              "text": "Vous pouvez vendre vos titres et retirer les sommes à tout moment, sans conséquence sur le fonctionnement du compte."
+            },
+            {
+              "title": "La fiscalité",
+              "text": "Les dividendes, les intérêts et les plus-values sont imposés l'année de leur perception, au prélèvement forfaitaire unique ou, sur option, au barème de l'impôt sur le revenu, auxquels s'ajoutent les prélèvements sociaux. Les moins-values peuvent être imputées sur les plus-values de même nature, l'année même ou au cours des dix années suivantes : une gestion attentive des cessions permet d'en tirer parti."
+            },
+            {
+              "title": "Un outil de transmission",
+              "text": "Les titres transmis par donation sont retenus pour leur valeur au jour de la donation, ce qui efface la plus-value latente pour le bénéficiaire. Le compte-titres se prête aussi à la donation en démembrement, ou à l'apport à une société civile dans le cadre d'une organisation patrimoniale plus large."
+            }
+          ],
+          "title": "Le compte-titres, un accès direct aux marchés financiers",
+          "intro": "Le compte-titres est l'enveloppe la plus ouverte pour investir sur les marchés : il ne comporte ni plafond de versement, ni restriction géographique, ni contrainte de durée. Cette liberté en fait un complément naturel de l'assurance-vie et du PEA, à condition d'en maîtriser la fiscalité. Nous l'intégrons à votre stratégie lorsque l'investissement en direct répond à vos objectifs.",
+          "forWhom": "Le compte-titres s'adresse aux investisseurs qui souhaitent détenir des titres en direct, investir au-delà des plafonds des enveloppes réglementées ou accéder à des marchés et à des supports que celles-ci n'accueillent pas.",
+          "accompaniment": [
+            "la définition de votre allocation et de votre profil d'investisseur",
+            "la sélection de l'établissement teneur de compte, après comparaison des frais",
+            "le choix des supports et la répartition entre compte-titres, assurance-vie et PEA",
+            "le suivi de vos positions et la gestion des plus et moins-values",
+            "l'étude des solutions de transmission"
+          ],
+          "warning": "La valeur des titres évolue avec les marchés et comporte un risque de perte en capital. Le compte supporte des frais (droits de garde, frais de transaction, frais de gestion le cas échéant) qui pèsent sur sa performance. La fiscalité applicable peut évoluer.",
+          "slug": "compte-titres",
+          "name": "Compte-titres"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Le PEA est ouvert par une personne physique fiscalement domiciliée en France, à raison d'un seul plan par personne. Il prend la forme d'un compte-titres associé à un compte espèces, ou d'un contrat de capitalisation. Les versements se font uniquement en numéraire, dans la limite d'un plafond fixé par la loi. Le PEA-PME peut être détenu en complément du PEA, avec un plafond propre et un plafond global commun aux deux plans."
+            },
+            {
+              "title": "Les titres éligibles",
+              "text": "Le PEA accueille des actions de sociétés ayant leur siège dans l'Union européenne ou l'Espace économique européen, ainsi que des fonds investis majoritairement dans ces actions. Le PEA-PME est réservé aux titres de petites et moyennes entreprises et d'entreprises de taille intermédiaire répondant à des critères d'effectif, de chiffre d'affaires et de bilan. Vous ne pouvez pas y loger les titres d'une société dont vous détenez, avec votre famille, une part importante du capital."
+            },
+            {
+              "title": "La fiscalité",
+              "text": "Tant qu'aucun retrait n'est effectué, les dividendes et les plus-values réalisés dans le plan ne sont pas imposés. Après cinq ans, les gains retirés sont exonérés d'impôt sur le revenu, seuls les prélèvements sociaux restant dus. Un retrait avant cinq ans entraîne en principe la clôture du plan et l'imposition des gains."
+            },
+            {
+              "title": "La disponibilité",
+              "text": "Après cinq ans, vous pouvez effectuer des retraits partiels sans clôturer le plan, ou percevoir une rente viagère. Le plan est clôturé au décès de son titulaire ; la plus-value acquise est alors exonérée d'impôt sur le revenu, mais les titres entrent dans la succession."
+            }
+          ],
+          "title": "Le PEA et le PEA-PME, investir dans les entreprises européennes en franchise d'impôt",
+          "intro": "Le plan d'épargne en actions et sa déclinaison consacrée aux PME et ETI permettent d'investir en actions européennes dans un cadre fiscal favorable, en contrepartie d'une durée de détention et de règles de fonctionnement précises. Bien employés, ils constituent un pilier de la part actions de votre patrimoine.",
+          "forWhom": "Le PEA s'adresse aux investisseurs qui souhaitent constituer, sur un horizon d'au moins cinq ans, une épargne investie en actions européennes. Le PEA-PME convient à ceux qui veulent soutenir le financement des entreprises de taille moyenne et acceptent un risque plus élevé.",
+          "accompaniment": [
+            "l'étude de la place du PEA dans votre allocation, en complément de l'assurance-vie et du compte-titres",
+            "le choix entre PEA bancaire et PEA assurance, et la sélection de l'établissement",
+            "la sélection des supports et le suivi de la répartition des investissements",
+            "le calendrier des versements et des retraits",
+            "la vérification de l'éligibilité des titres que vous souhaitez y loger"
+          ],
+          "warning": "Investis en actions, le PEA et le PEA-PME présentent un risque de perte en capital ; les titres de PME et d'ETI peuvent être moins liquides. Les versements sont plafonnés et l'univers d'investissement est limité aux titres éligibles. La fiscalité applicable peut évoluer.",
+          "slug": "pea-et-pea-pme",
+          "name": "PEA et PEA-PME"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Émis par une banque, généralement sous la forme d'un titre de créance, le produit structuré est construit autour de quelques paramètres fixés à l'origine :",
+              "items": [
+                {
+                  "label": "le sous-jacent",
+                  "text": "un indice boursier, une action ou un panier d'actifs"
+                },
+                {
+                  "label": "le coupon",
+                  "text": "le gain versé ou capitalisé si certaines conditions de marché sont remplies"
+                },
+                {
+                  "label": "la durée",
+                  "text": "une échéance maximale, avec souvent la possibilité d'un remboursement anticipé"
+                },
+                {
+                  "label": "le niveau de protection",
+                  "text": "le seuil en dessous duquel le capital n'est plus préservé à l'échéance."
+                }
+              ]
+            },
+            {
+              "title": "Comment les détenir ?",
+              "text": "Les produits structurés peuvent être logés dans un compte-titres, ou comme unités de compte dans un contrat d'assurance-vie ou de capitalisation, y compris luxembourgeois. Leur fiscalité est alors celle de l'enveloppe qui les accueille."
+            },
+            {
+              "title": "Une solution sur mesure",
+              "text": "Au-delà des produits proposés au public, certains produits peuvent être construits pour un investisseur ou un groupe d'investisseurs, avec un sous-jacent, une durée et un niveau de protection adaptés à leurs objectifs."
+            }
+          ],
+          "title": "Les produits structurés, un scénario de rendement défini à l'avance",
+          "intro": "Un produit structuré repose sur un principe simple : les conditions de son rendement et de son remboursement sont connues dès la souscription, en fonction de l'évolution d'un actif de référence. Cette lisibilité en fait une solution appréciée pour diversifier un patrimoine, à condition d'en comprendre précisément le mécanisme et les risques. Nous ne les recommandons qu'après vous les avoir expliqués en détail.",
+          "forWhom": "Les produits structurés s'adressent aux investisseurs qui disposent d'un horizon de placement compatible avec leur durée, qui en comprennent le fonctionnement et qui souhaitent compléter leur allocation par une exposition aux marchés au rendement encadré.",
+          "accompaniment": [
+            "l'analyse de votre profil, de vos connaissances et de votre horizon de placement",
+            "l'explication du mécanisme de chaque produit et de ses scénarios de remboursement",
+            "la sélection des produits et des émetteurs, après analyse de leur solidité",
+            "le choix de l'enveloppe la plus adaptée pour les détenir",
+            "le suivi des produits jusqu'à leur échéance"
+          ],
+          "warning": "Les produits structurés présentent un risque de perte en capital, partielle ou totale, à l'échéance comme en cas de sortie anticipée. Ils exposent au risque de défaillance ou de dégradation de la solvabilité de l'émetteur. Leur durée effective n'est pas connue à l'avance, la revente avant l'échéance peut se faire à un prix défavorable, et le gain est en général plafonné au niveau du coupon.",
+          "slug": "produits-structures",
+          "name": "Produits structurés"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Vous signez un mandat avec une société de gestion de portefeuille. Ce mandat précise vos objectifs, votre horizon, votre profil de risque et, le cas échéant, vos exclusions ou vos préférences en matière d'investissement responsable. Le gérant prend ensuite les décisions d'investissement dans ce cadre et vous rend compte régulièrement de sa gestion."
+            },
+            {
+              "title": "Où s'applique-t-elle ?",
+              "text": "La gestion sous mandat peut porter sur un compte-titres, un PEA, ou un contrat d'assurance-vie ou de capitalisation, y compris luxembourgeois. Sa fiscalité est celle de l'enveloppe concernée."
+            },
+            {
+              "title": "Ses atouts",
+              "items": [
+                {
+                  "label": "Une gestion professionnelle",
+                  "text": "des équipes dédiées suivent les marchés en permanence et ajustent votre portefeuille."
+                },
+                {
+                  "label": "Une approche personnalisée",
+                  "text": "la gestion est construite à partir de votre situation, de vos objectifs et de votre profil de risque."
+                },
+                {
+                  "label": "Une diversification maîtrisée",
+                  "text": "votre capital est réparti entre plusieurs classes d'actifs, zones géographiques et secteurs."
+                },
+                {
+                  "label": "Une architecture ouverte",
+                  "text": "nous sélectionnons le gérant parmi plusieurs sociétés de gestion, après analyse de leur méthode, de leurs résultats et de leurs frais."
+                }
+              ]
+            }
+          ],
+          "title": "La gestion sous mandat, confier la gestion de vos actifs à un professionnel",
+          "intro": "Suivre les marchés, arbitrer au bon moment, maintenir une allocation équilibrée : la gestion d'un portefeuille demande du temps et de l'expertise. La gestion sous mandat vous permet de confier cette mission à une société de gestion agréée, dans un cadre défini avec vous. Nous sélectionnons le gérant et suivons sa gestion à vos côtés.",
+          "forWhom": "La gestion sous mandat s'adresse aux personnes qui souhaitent déléguer le suivi de leurs placements, faute de temps ou par choix, tout en conservant une vision claire de la gestion menée.",
+          "accompaniment": [
+            "la définition avec vous de vos objectifs et de votre profil de risque",
+            "la sélection de la société de gestion et de l'orientation de gestion",
+            "la vérification du respect du mandat et l'analyse des comptes rendus de gestion",
+            "des rendez-vous réguliers pour faire le point et adapter le mandat à l'évolution de votre situation"
+          ],
+          "warning": "La gestion sous mandat ne garantit pas de performance et comporte un risque de perte en capital. Elle entraîne des frais de gestion qui s'ajoutent à ceux de l'enveloppe. Les performances passées ne préjugent pas des performances futures.",
+          "slug": "gestion-sous-mandat",
+          "name": "Gestion sous mandat"
+        }
+      ]
+    },
+    {
+      "cards": [
+        {
+          "label": "SCPI et OPCI",
+          "text": "investir dans l'immobilier d'entreprise (bureaux, commerces, santé, logistique) en acquérant des parts d'une société dont une société de gestion agréée sélectionne les immeubles, perçoit les loyers et assure la gestion. Une solution sans contrainte de gestion, accessible en direct, à crédit ou au sein d'un contrat d'assurance-vie. Les revenus et le capital ne sont pas garantis, et la revente des parts peut demander du temps.",
+          "slug": "scpi-et-opci"
+        },
+        {
+          "label": "Immobilier locatif",
+          "text": "constituer un patrimoine détenu en direct, en location nue ou meublée, dans le neuf comme dans l'ancien. Nous étudions avec vous l'emplacement, la rentabilité, le régime fiscal des loyers et le mode de détention, en nom propre ou au travers d'une société civile.",
+          "slug": "immobilier-locatif"
+        },
+        {
+          "label": "Immobilier et fiscalité",
+          "text": "certains investissements immobiliers ouvrent droit à un avantage fiscal en contrepartie d'un engagement de location ou de travaux : déficit foncier, restauration d'immeubles anciens (Malraux, Monuments historiques) ou dispositifs en faveur du logement. Ces opérations se décident d'abord sur la qualité du bien, l'avantage fiscal venant ensuite.",
+          "slug": "immobilier-et-fiscalite"
+        },
+        {
+          "label": "Nue-propriété",
+          "text": "acquérir la nue-propriété d'un bien pour une durée fixée, pendant laquelle un bailleur en perçoit les loyers et en assume l'entretien, puis en récupérer la pleine propriété au terme du démembrement. Une solution adaptée à la préparation de la retraite ou d'une transmission, sans revenus pendant la durée de l'opération.",
+          "slug": "nue-propriete"
+        },
+        {
+          "label": "Bois, forêts et vignobles",
+          "text": "des actifs réels de long terme, détenus en direct ou au travers de groupements, qui associent diversification, transmission et, sous conditions, un cadre fiscal spécifique. Leur rendement est modeste et leur liquidité limitée.",
+          "slug": "bois-forets-et-vignobles"
+        },
+        {
+          "label": "Financement de vos projets immobiliers",
+          "text": "le recours au crédit reste un levier pour investir sans mobiliser votre épargne. Nous étudions avec vous le montage le plus adapté (durée, garanties, assurance emprunteur, crédit in fine ou amortissable) et consultons nos partenaires bancaires.",
+          "slug": "financement-immobilier"
+        }
+      ],
+      "title": "L'immobilier, une valeur patrimoniale à structurer avec soin",
+      "intro": "L'immobilier occupe une place singulière dans un patrimoine : il se transmet, il procure des revenus, il peut alléger votre fiscalité et il se finance en partie à crédit. Ses formes sont pourtant très différentes, de la détention en direct à la pierre-papier, et chacune répond à un objectif, un horizon et une fiscalité qui lui sont propres. Nous vous aidons à choisir la forme adaptée à votre situation, à sélectionner les biens ou les sociétés de gestion, puis à organiser la détention et le financement de vos investissements.",
+      "warning": "un investissement immobilier comporte un risque de perte en capital et une liquidité limitée. Les revenus ne sont pas garantis et dépendent de l'évolution du marché locatif. Les avantages fiscaux sont soumis à des conditions de durée et d'engagement, et leur non-respect entraîne leur remise en cause. Un crédit vous engage et doit être remboursé : vérifiez vos capacités de remboursement avant de vous engager.",
+      "slug": "placements-immobiliers",
+      "name": "Placements immobiliers",
+      "products": [
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Une SCPI collecte l'épargne de ses associés pour acquérir et gérer un patrimoine immobilier. La société de gestion, agréée par l'Autorité des marchés financiers, sélectionne les immeubles, perçoit les loyers et les redistribue aux associés, généralement chaque trimestre. L'OPCI associe à l'immobilier une part d'actifs financiers et de liquidités, ce qui facilite en principe la revente des parts."
+            },
+            {
+              "title": "Plusieurs modes de détention",
+              "items": [
+                {
+                  "text": "En direct, pour percevoir des revenus réguliers"
+                },
+                {
+                  "text": "À crédit, pour constituer un patrimoine en mobilisant peu d'épargne, les intérêts d'emprunt venant en déduction des revenus perçus"
+                },
+                {
+                  "text": "En démembrement, en acquérant la seule nue-propriété des parts pour préparer l'avenir sans revenus imposables, ou l'usufruit pour percevoir des revenus pendant une durée définie"
+                },
+                {
+                  "text": "Au sein d'un contrat d'assurance-vie ou de capitalisation, pour bénéficier de la fiscalité de l'enveloppe."
+                }
+              ]
+            },
+            {
+              "title": "La fiscalité",
+              "text": "Détenues en direct, les parts de SCPI produisent des revenus fonciers, soumis à l'impôt sur le revenu et aux prélèvements sociaux. Les SCPI investies à l'étranger relèvent de règles particulières, fixées par les conventions fiscales, qui peuvent alléger l'imposition. Le mode de détention est donc un choix aussi important que celui de la SCPI elle-même."
+            }
+          ],
+          "title": "LA PIERRE-PAPIER, l'immobilier sans les contraintes de gestion",
+          "intro": "Investir dans des immeubles de bureaux, de commerces, de santé ou de logistique, répartis entre plusieurs villes et plusieurs pays, sans avoir à rechercher de locataires ni à gérer de travaux : c'est ce que permettent les SCPI et les OPCI. Leur intérêt dépend toutefois de la qualité de la société de gestion, de la composition du patrimoine et du mode de détention retenu. Nous les sélectionnons avec exigence et les intégrons à votre stratégie lorsqu'elles répondent à vos objectifs.",
+          "forWhom": "Les SCPI et les OPCI s'adressent aux personnes qui souhaitent diversifier leur patrimoine dans l'immobilier, percevoir des revenus complémentaires ou préparer leur retraite, sur un horizon d'au moins huit à dix ans.",
+          "accompaniment": [
+            "l'analyse de vos objectifs, de votre fiscalité et de votre horizon",
+            "la sélection des SCPI et des OPCI, après étude de la société de gestion, du patrimoine, du taux d'occupation et des frais",
+            "le choix du mode de détention : en direct, à crédit, en démembrement ou en assurance-vie",
+            "la répartition entre plusieurs sociétés pour diversifier les risques",
+            "le suivi de vos parts et, le moment venu, l'organisation de leur revente"
+          ],
+          "warning": "Les SCPI et les OPCI présentent un risque de perte en capital. Les revenus ne sont pas garantis et dépendent de l'évolution du marché immobilier. La revente des parts n'est pas garantie et peut demander du temps. Les frais de souscription sont élevés, ce qui suppose une durée de détention longue.",
+          "slug": "scpi-et-opci",
+          "name": "SCPI et OPCI"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Location nue ou meublée",
+              "text": "En location nue, les loyers sont imposés dans la catégorie des revenus fonciers, et les charges, travaux et intérêts d'emprunt peuvent venir en déduction. En location meublée, les loyers relèvent des bénéfices industriels et commerciaux, avec un régime propre à la location meublée non professionnelle. Les règles de chacun de ces régimes évoluent régulièrement : nous vous présentons celles en vigueur au moment de votre projet."
+            },
+            {
+              "title": "Le mode de détention",
+              "text": "Un bien peut être acquis en nom propre, à plusieurs, ou au travers d'une société civile immobilière. La société civile facilite la gestion à plusieurs et la transmission progressive des parts à vos enfants, et peut, selon son régime fiscal, modifier l'imposition des loyers et de la plus-value."
+            },
+            {
+              "title": "Le levier du crédit",
+              "text": "Financer votre acquisition à crédit vous permet de constituer un patrimoine en mobilisant peu d'épargne, les loyers contribuant au remboursement. La durée, l'apport, l'assurance emprunteur et la forme du prêt sont à définir selon votre situation et vos autres projets."
+            }
+          ],
+          "title": "L'immobilier locatif, bâtir un patrimoine pierre après pierre",
+          "intro": "Détenir un bien en direct reste l'un des moyens les plus concrets de constituer un patrimoine : il procure des revenus, se finance en grande partie à crédit et se transmet. Sa réussite repose pourtant sur une série de choix qui dépassent le seul bien : le marché, le type de location, le régime fiscal, le mode de détention et le financement. Nous vous accompagnons dans chacun d'eux.",
+          "forWhom": "L'immobilier locatif s'adresse aux personnes qui souhaitent se constituer un patrimoine, préparer leur retraite ou compléter leurs revenus, et qui acceptent les contraintes propres à la détention directe.",
+          "accompaniment": [
+            "l'étude de votre projet : objectifs, budget, capacité d'emprunt et fiscalité",
+            "le choix entre location nue et meublée, neuf et ancien",
+            "le choix du mode de détention, en lien avec votre notaire",
+            "la recherche du financement, auprès de nos partenaires bancaires",
+            "le suivi de votre investissement et de sa fiscalité dans le temps"
+          ],
+          "warning": "Un investissement immobilier comporte un risque de perte en capital et une liquidité limitée. Les loyers ne sont pas garantis : vacance locative, impayés et travaux peuvent réduire la rentabilité. La fiscalité applicable peut évoluer.",
+          "slug": "immobilier-locatif",
+          "name": "Immobilier locatif"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Les principaux dispositifs",
+              "items": [
+                {
+                  "label": "Le déficit foncier",
+                  "text": "les travaux de rénovation réalisés dans un bien loué nu viennent en déduction de vos revenus fonciers, puis, dans une certaine limite, de votre revenu global. Le bien doit rester loué pendant une durée minimale."
+                },
+                {
+                  "label": "La loi Malraux",
+                  "text": "la restauration complète d'un immeuble situé dans un site patrimonial remarquable ouvre droit à une réduction d'impôt calculée sur le montant des travaux, en contrepartie d'un engagement de location."
+                },
+                {
+                  "label": "Les monuments historiques",
+                  "text": "les travaux de restauration d'un immeuble classé ou inscrit peuvent être déduits du revenu global, sans être soumis au plafonnement des niches fiscales, en contrepartie d'un engagement de conservation du bien."
+                },
+                {
+                  "label": "Les dispositifs en faveur du logement",
+                  "text": "la loi de finances prévoit des avantages pour l'investissement locatif, sous conditions de plafonds de loyers et de ressources des locataires."
+                }
+              ]
+            },
+            {
+              "title": "Le plafonnement des avantages fiscaux",
+              "text": "La plupart de ces dispositifs entrent dans le plafonnement global des avantages fiscaux. Nous calculons avec vous l'économie d'impôt réelle, au regard de votre imposition et de vos autres investissements."
+            }
+          ],
+          "title": "Investir dans l'immobilier tout en allégeant votre fiscalité",
+          "intro": "Pour encourager la rénovation du patrimoine ancien et la construction de logements, la loi accorde des avantages fiscaux aux investisseurs qui acceptent certains engagements. Ces dispositifs peuvent réduire durablement votre imposition, à condition de ne jamais perdre de vue l'essentiel : la qualité du bien, son emplacement et son prix. Un avantage fiscal ne compense pas un mauvais investissement.",
+          "forWhom": "Ces solutions s'adressent aux contribuables fortement imposés, qui disposent de revenus fonciers ou d'une capacité d'investissement sur le long terme, et qui acceptent les engagements de durée qui les accompagnent.",
+          "accompaniment": [
+            "l'analyse de votre imposition et du dispositif le plus adapté",
+            "la sélection des opérations et des opérateurs, après étude du bien, de l'emplacement et du prix",
+            "le calcul de l'économie d'impôt réelle et de la rentabilité globale",
+            "le suivi de vos engagements et de vos déclarations fiscales"
+          ],
+          "warning": "Ces investissements comportent un risque de perte en capital et une liquidité limitée. Le non-respect des engagements entraîne la remise en cause de l'avantage fiscal. Les délais et le coût des travaux peuvent dépasser les prévisions. La fiscalité applicable peut évoluer.",
+          "slug": "immobilier-et-fiscalite",
+          "name": "Immobilier et fiscalité"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "La propriété du bien est partagée pour une durée déterminée, en général de quinze à vingt ans. Vous acquérez la nue-propriété ; un bailleur, souvent social ou institutionnel, acquiert l'usufruit : il loue le logement, en perçoit les loyers et prend en charge sa gestion et son entretien. Au terme de la période, vous récupérez la pleine propriété sans formalité ni frais : vous pouvez alors occuper le bien, le louer ou le vendre."
+            },
+            {
+              "title": "Ses atouts",
+              "items": [
+                {
+                  "label": "Une décote à l'acquisition",
+                  "text": "le prix de la nue-propriété tient compte des loyers dont vous renoncez à bénéficier pendant la durée du démembrement."
+                },
+                {
+                  "label": "Aucune gestion",
+                  "text": "l'usufruitier assume la location, les charges et l'entretien."
+                },
+                {
+                  "label": "Une fiscalité allégée",
+                  "text": "en l'absence de loyers, le bien ne génère pas de revenus imposables pendant la durée du démembrement. Les intérêts d'un emprunt peuvent, sous conditions, être déduits de vos autres revenus fonciers, et la nue-propriété n'entre pas, sous conditions, dans l'assiette de l'impôt sur la fortune immobilière."
+                }
+              ]
+            }
+          ],
+          "title": "La nue-propriété, investir aujourd'hui pour disposer demain",
+          "intro": "Acquérir la seule nue-propriété d'un logement, c'est l'acheter avec une décote importante, sans gestion ni revenus pendant une durée fixée, puis en devenir pleinement propriétaire au terme de cette période. Une solution qui convient particulièrement à ceux qui n'ont pas besoin de revenus aujourd'hui et souhaitent préparer leur retraite ou leur transmission.",
+          "forWhom": "La nue-propriété s'adresse aux personnes fortement imposées qui n'ont pas besoin de revenus immédiats, qui souhaitent préparer leur retraite, ou transmettre un bien à leurs enfants dans des conditions favorables.",
+          "accompaniment": [
+            "l'étude de l'intérêt de la nue-propriété dans votre stratégie",
+            "la sélection des programmes, après analyse de l'emplacement, du prix et de la qualité de l'usufruitier",
+            "la recherche du financement, le cas échéant",
+            "l'anticipation de la fin du démembrement : occupation, location ou revente"
+          ],
+          "warning": "La nue-propriété ne produit aucun revenu pendant la durée du démembrement. La revente avant son terme est possible mais peut se faire à un prix défavorable. La valeur du bien à l'issue de la période n'est pas garantie et dépend du marché immobilier. La fiscalité applicable peut évoluer.",
+          "slug": "nue-propriete",
+          "name": "Nue-propriété"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Deux façons d'investir",
+              "items": [
+                {
+                  "text": "En direct, par l'acquisition d'une forêt ou d'un domaine viticole, qui suppose un investissement important et une gestion confiée à des professionnels"
+                },
+                {
+                  "text": "Au travers d'un groupement forestier ou viticole, dont les parts permettent d'accéder à ces actifs avec un montant plus mesuré, la gestion étant assurée par une société spécialisée."
+                }
+              ]
+            },
+            {
+              "title": "Un cadre fiscal favorable",
+              "text": "Les bois et forêts, ainsi que les parts de groupements, peuvent bénéficier d'une exonération partielle des droits de donation et de succession et de l'impôt sur la fortune immobilière, à condition de respecter un engagement de gestion durable sur une longue période. Certains investissements forestiers ouvrent également droit à une réduction d'impôt sur le revenu."
+            }
+          ],
+          "title": "Bois, forêts et vignobles, des actifs réels à transmettre",
+          "intro": "Investir dans une forêt ou un vignoble, c'est détenir un actif tangible, inscrit dans le temps long, qui ne dépend pas des marchés financiers. Au-delà de leur dimension patrimoniale, ces investissements bénéficient d'un cadre fiscal spécifique en matière de transmission et d'impôt sur la fortune immobilière, sous réserve d'engagements de gestion.",
+          "forWhom": "Ces actifs s'adressent aux personnes qui souhaitent diversifier leur patrimoine, préparer la transmission d'un bien à leurs enfants et qui acceptent un rendement modeste en contrepartie de ces atouts.",
+          "accompaniment": [
+            "l'étude de l'intérêt de ces actifs dans votre stratégie de transmission",
+            "la sélection des groupements ou des biens, avec des gestionnaires spécialisés",
+            "la vérification des conditions d'application du régime fiscal",
+            "le suivi des engagements de gestion dans le temps"
+          ],
+          "warning": "Ces investissements présentent un risque de perte en capital et une liquidité faible : la revente peut demander du temps. Leur rendement est modeste et soumis à des aléas climatiques, sanitaires et économiques. Les avantages fiscaux supposent le respect d'engagements sur une longue durée.",
+          "slug": "bois-forets-et-vignobles",
+          "name": "Bois, forêts et vignobles"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Plusieurs formes de crédit",
+              "items": [
+                {
+                  "label": "Le crédit amortissable",
+                  "text": "le capital est remboursé progressivement, avec les intérêts, à chaque échéance."
+                },
+                {
+                  "label": "Le crédit in fine",
+                  "text": "seuls les intérêts sont payés pendant la durée du prêt, le capital étant remboursé en une fois à l'échéance, souvent grâce à un placement constitué en parallèle."
+                },
+                {
+                  "label": "Le crédit adossé à un patrimoine financier",
+                  "text": "votre épargne, par exemple un contrat d'assurance-vie, sert de garantie au prêt et continue d'être investie."
+                }
+              ]
+            },
+            {
+              "title": "L'assurance emprunteur",
+              "text": "Elle protège vos proches et votre patrimoine en cas de décès ou d'invalidité. Vous pouvez choisir un contrat différent de celui proposé par la banque, à garanties équivalentes : c'est souvent une source d'économies."
+            }
+          ],
+          "title": "Financer vos projets immobiliers, un levier à construire avec soin",
+          "intro": "Le crédit est souvent l'outil qui rend un projet possible : acquérir votre résidence principale, investir dans un bien locatif ou dans des parts de SCPI, sans mobiliser l'ensemble de votre épargne. Bien construit, il s'intègre à votre stratégie patrimoniale ; mal calibré, il la fragilise. Nous étudions avec vous le financement le plus adapté, puis consultons nos partenaires bancaires.",
+          "forWhom": "Ces solutions s'adressent à toute personne qui souhaite financer un projet immobilier, qu'il s'agisse de sa résidence principale, d'un investissement locatif ou d'un projet patrimonial plus large.",
+          "accompaniment": [
+            "l'analyse de votre capacité d'emprunt et de l'équilibre de votre patrimoine",
+            "le choix de la forme du crédit, de sa durée et des garanties",
+            "la consultation de nos partenaires bancaires et la comparaison des offres",
+            "l'étude de l'assurance emprunteur",
+            "le suivi de votre financement, et sa renégociation lorsque c'est pertinent"
+          ],
+          "warning": "Un crédit vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. L'octroi d'un prêt est soumis à l'accord de l'établissement prêteur.",
+          "slug": "financement-immobilier",
+          "name": "Financement immobilier"
+        }
+      ]
+    },
+    {
+      "cards": [
+        {
+          "label": "Capital-investissement",
+          "text": "prendre part au capital d'entreprises non cotées, à différents stades de leur développement (amorçage, croissance, transmission), au travers de fonds gérés par des équipes spécialisées. Une solution également utilisée pour réinvestir le produit d'une cession d'entreprise.",
+          "slug": "capital-investissement"
+        },
+        {
+          "label": "Dette privée",
+          "text": "financer des entreprises par des prêts accordés en dehors du circuit bancaire, en contrepartie d'un rendement défini à l'avance, avec un risque de défaut de l'emprunteur.",
+          "slug": "dette-privee"
+        },
+        {
+          "label": "Infrastructures",
+          "text": "investir dans des actifs essentiels et durables (énergie, transport, télécommunications, santé), dont les revenus s'inscrivent souvent dans des contrats de long terme.",
+          "slug": "infrastructures"
+        },
+        {
+          "label": "Club deals",
+          "text": "co-investir, aux côtés d'autres investisseurs, dans une opération identifiée (entreprise, immobilier), avec un accès direct à son analyse. Ces opérations sont réservées à des investisseurs avertis.",
+          "slug": "club-deals"
+        },
+        {
+          "label": "Investissement outre-mer (Girardin)",
+          "text": "participer au financement d'équipements productifs dans les territoires d'outre-mer, en contrepartie d'une réduction d'impôt. Un dispositif qui comporte des risques propres à chaque opération et qui doit s'inscrire dans une stratégie fiscale d'ensemble.",
+          "slug": "girardin"
+        }
+      ],
+      "title": "Investir dans l'économie réelle, au-delà des marchés cotés",
+      "intro": "Longtemps réservés aux investisseurs institutionnels, les actifs non cotés sont aujourd'hui accessibles à une clientèle privée, au travers de fonds sélectionnés. Ils permettent de financer directement des entreprises, des projets d'infrastructure ou des actifs réels, et d'apporter à un patrimoine une diversification qui ne dépend pas de la cote. Ces investissements demandent en contrepartie un horizon long et une bonne compréhension de leurs risques : nous ne les recommandons que lorsqu'ils trouvent leur place dans votre stratégie, et pour une part mesurée de votre patrimoine.",
+      "access": "Selon les fonds, ces investissements peuvent être souscrits en direct, ou logés dans un contrat d'assurance-vie, de capitalisation ou un PER, ce qui en modifie la fiscalité et parfois l'accessibilité.",
+      "warning": "les investissements non cotés présentent un risque de perte en capital totale ou partielle et une liquidité très réduite : les sommes sont en général bloquées pendant plusieurs années, souvent plus de dix ans. Les distributions ne sont pas garanties. Les avantages fiscaux sont soumis à des conditions de durée de détention et de respect des règles du dispositif.",
+      "slug": "non-cote-private-equity",
+      "name": "Non coté & Private Equity",
+      "products": [
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "L'investissement passe le plus souvent par des fonds gérés par des équipes spécialisées, qui sélectionnent les entreprises, les accompagnent pendant plusieurs années, puis cèdent leurs participations. Les sommes sont appelées progressivement, au fil des investissements, et restituées lors des cessions. Selon leur stratégie, les fonds interviennent en amorçage, en capital-développement ou en capital-transmission."
+            },
+            {
+              "title": "Comment y accéder ?",
+              "items": [
+                {
+                  "text": "En direct, par la souscription de parts de fonds, dont certains ouvrent droit à une réduction d'impôt sur le revenu en contrepartie d'une durée de conservation"
+                },
+                {
+                  "text": "Au sein d'un contrat d'assurance-vie, de capitalisation ou d'un PER, lorsque l'assureur les référence"
+                },
+                {
+                  "text": "Dans le cadre du réinvestissement du produit d'une cession d'entreprise, pour respecter les conditions du report d'imposition de la plus-value lorsque la cession suit un apport à une holding."
+                }
+              ]
+            }
+          ],
+          "title": "Le capital-investissement, accompagner la croissance des entreprises",
+          "intro": "Le capital-investissement consiste à prendre part au capital d'entreprises non cotées, pour les accompagner dans leur création, leur développement ou leur transmission. Il permet à un patrimoine privé d'accéder à une part de l'économie que les marchés cotés ne reflètent pas, avec un potentiel de performance sur le long terme et des risques à la mesure de ce potentiel.",
+          "forWhom": "Le capital-investissement s'adresse aux investisseurs disposant d'un patrimoine déjà diversifié, qui acceptent d'immobiliser une partie de leur épargne pendant de nombreuses années, et aux dirigeants qui réinvestissent le produit de la cession de leur entreprise.",
+          "accompaniment": [
+            "la définition de la part de votre patrimoine que vous pouvez consacrer au non coté",
+            "la sélection des fonds et des sociétés de gestion, après analyse de leur stratégie, de leurs résultats passés et de leurs frais",
+            "le choix du mode de détention le plus adapté",
+            "la construction d'un programme d'investissement réparti dans le temps",
+            "le suivi des appels de fonds et des distributions"
+          ],
+          "warning": "Le capital-investissement présente un risque de perte en capital, totale ou partielle. Les sommes sont bloquées pendant une longue durée, souvent supérieure à dix ans. Les distributions et leur calendrier ne sont pas garantis. Les avantages fiscaux supposent le respect d'une durée de conservation.",
+          "slug": "capital-investissement",
+          "name": "Capital-investissement"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Le fonds accorde des prêts à des entreprises non cotées, souvent pour financer leur développement ou une opération d'acquisition. Les intérêts perçus constituent l'essentiel du rendement. Selon le rang du prêt, dette senior ou dette subordonnée, le risque et la rémunération diffèrent : un prêt remboursé en priorité est moins risqué, mais moins rémunéré."
+            },
+            {
+              "title": "Comment y accéder ?",
+              "text": "Directement par la souscription de parts de fonds, ou au sein d'un contrat d'assurance-vie ou de capitalisation lorsque l'assureur les référence."
+            }
+          ],
+          "title": "La dette privée, financer les entreprises en dehors des banques",
+          "intro": "De plus en plus d'entreprises se financent auprès de fonds spécialisés plutôt qu'auprès des banques. Investir dans ces fonds, c'est prêter à des entreprises sélectionnées, en contrepartie d'un rendement défini dans les contrats de prêt. Une classe d'actifs qui complète une allocation en offrant des revenus réguliers, avec un horizon plus court que le capital-investissement.",
+          "forWhom": "La dette privée s'adresse aux investisseurs qui recherchent des revenus réguliers et une diversification, et qui acceptent une liquidité réduite pendant plusieurs années.",
+          "accompaniment": [
+            "l'analyse de la place de la dette privée dans votre allocation",
+            "la sélection des fonds, après étude de leur stratégie, de la qualité des emprunteurs et des garanties",
+            "le choix du mode de détention",
+            "le suivi du fonds jusqu'à son échéance"
+          ],
+          "warning": "La dette privée présente un risque de perte en capital, notamment en cas de défaut des entreprises emprunteuses. Les sommes sont en général bloquées pendant plusieurs années. Le rendement n'est pas garanti.",
+          "slug": "dette-privee",
+          "name": "Dette privée"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Les fonds d'infrastructures acquièrent ou financent ces actifs, en assurent la gestion sur une longue période, puis les cèdent. Certains fonds, dits « ouverts », permettent de souscrire et de demander le rachat de parts à intervalles réguliers, dans certaines limites."
+            },
+            {
+              "title": "Comment y accéder ?",
+              "text": "Par la souscription de parts de fonds, en direct ou au sein d'un contrat d'assurance-vie ou de capitalisation lorsque l'assureur les référence."
+            }
+          ],
+          "title": "Les infrastructures, investir dans les actifs essentiels de l'économie",
+          "intro": "Réseaux d'énergie, production d'énergie renouvelable, transports, télécommunications, établissements de santé : les infrastructures sont des actifs indispensables, qui rendent des services dont la demande reste stable. Leurs revenus reposent souvent sur des contrats de long terme ou des tarifs encadrés. Elles apportent à un patrimoine une source de revenus peu liée aux cycles des marchés financiers.",
+          "forWhom": "Les infrastructures s'adressent aux investisseurs de long terme qui recherchent des revenus réguliers et une diversification, et qui acceptent une liquidité limitée.",
+          "accompaniment": [
+            "l'analyse de la place de ces actifs dans votre allocation",
+            "la sélection des fonds, après étude de leurs actifs, de leurs contrats et de leurs frais",
+            "le choix du mode de détention",
+            "le suivi de votre investissement dans le temps"
+          ],
+          "warning": "Les investissements en infrastructures présentent un risque de perte en capital. Leur liquidité est limitée et le rachat des parts peut être suspendu ou plafonné. Les revenus ne sont pas garantis et peuvent dépendre d'évolutions réglementaires.",
+          "slug": "infrastructures",
+          "name": "Infrastructures"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "L'opération est présentée par un opérateur spécialisé, qui l'a identifiée, analysée et en assure le suivi. Les investisseurs souscrivent, le plus souvent au travers d'une société créée pour l'occasion, aux côtés de l'opérateur, qui investit lui-même. Les modalités, la durée prévue et les conditions de sortie sont fixées dans la documentation de l'opération."
+            },
+            {
+              "title": "Pour les dirigeants",
+              "text": "Les club deals peuvent constituer un support de réinvestissement du produit de cession d'une entreprise, lorsque les conditions du report d'imposition de la plus-value l'exigent."
+            }
+          ],
+          "title": "Les club deals, co-investir dans une opération choisie",
+          "intro": "Un club deal réunit un nombre restreint d'investisseurs autour d'une opération précise : l'acquisition d'une entreprise, son développement, ou un projet immobilier. À la différence d'un fonds, vous savez dès l'origine dans quoi vous investissez, et vous avez accès à l'analyse détaillée de l'opération. Ces opérations, réservées à des investisseurs avertis, demandent une sélection rigoureuse.",
+          "forWhom": "Les club deals s'adressent à des investisseurs avertis, disposant d'un patrimoine diversifié et d'une bonne connaissance des risques de l'investissement non coté.",
+          "accompaniment": [
+            "l'étude de votre profil et de la part de votre patrimoine que vous pouvez y consacrer",
+            "la sélection des opérateurs et l'analyse de chaque opération",
+            "l'explication des documents juridiques et des conditions de sortie",
+            "le suivi de l'opération jusqu'à son dénouement"
+          ],
+          "warning": "Les club deals présentent un risque de perte en capital totale ou partielle. Ils sont peu diversifiés, puisqu'ils portent sur une seule opération. Les sommes sont bloquées jusqu'à la sortie, dont la date et les conditions ne sont pas garanties.",
+          "slug": "club-deals",
+          "name": "Club deals"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Le fonctionnement",
+              "text": "Vous effectuez un apport définitif, qui ne vous est pas restitué, dans une société qui acquiert un équipement et le loue à une entreprise ultramarine. L'année suivante, vous bénéficiez d'une réduction d'impôt d'un montant supérieur à votre apport. Au terme de la période d'exploitation, l'entreprise rachète l'équipement. L'opération est conduite par un opérateur spécialisé, appelé monteur."
+            },
+            {
+              "title": "Un avantage encadré",
+              "text": "La réduction d'impôt entre dans un plafonnement spécifique des avantages fiscaux. Elle n'est définitivement acquise qu'à condition que l'équipement soit exploité conformément aux règles du dispositif pendant toute la durée prévue."
+            }
+          ],
+          "title": "Le Girardin industriel, réduire votre impôt en finançant l'économie ultramarine",
+          "intro": "Le dispositif Girardin permet de participer au financement d'équipements productifs exploités par des entreprises des territoires d'outre-mer : véhicules, matériel agricole ou industriel, équipements d'énergie renouvelable. En contrepartie, vous bénéficiez d'une réduction d'impôt sur le revenu supérieure à votre apport. C'est une opération fiscale, qui doit être choisie avec soin et intégrée à votre stratégie d'ensemble.",
+          "forWhom": "Le Girardin industriel s'adresse aux contribuables dont l'impôt sur le revenu est élevé, qui recherchent une réduction d'impôt ponctuelle et qui ont déjà utilisé les autres leviers de leur stratégie fiscale.",
+          "accompaniment": [
+            "le calcul du montant adapté à votre imposition et à vos plafonds",
+            "la sélection des monteurs, après analyse de leur ancienneté, de leurs garanties et de la qualité de leurs opérations",
+            "la vérification des garanties proposées en cas de remise en cause de l'avantage fiscal",
+            "le suivi de l'opération et des déclarations fiscales"
+          ],
+          "warning": "L'apport n'est pas restitué : il est la contrepartie de la réduction d'impôt. L'avantage fiscal peut être remis en cause si l'exploitation de l'équipement ne respecte pas les conditions du dispositif. La réduction d'impôt est soumise à un plafonnement global. La fiscalité applicable peut évoluer.",
+          "slug": "girardin",
+          "name": "Investissement outre-mer (Girardin)"
+        }
+      ]
+    },
+    {
+      "cards": [
+        {
+          "label": "Prévoyance individuelle",
+          "text": "maintenir vos revenus en cas d'arrêt de travail ou d'invalidité, et garantir un capital ou une rente à vos proches en cas de décès. Les garanties sont définies selon votre statut, vos charges et vos engagements, notamment vos emprunts.",
+          "slug": "prevoyance-individuelle"
+        },
+        {
+          "label": "Santé individuelle",
+          "text": "compléter les remboursements de l'Assurance maladie avec une couverture adaptée à vos besoins et à ceux de votre famille.",
+          "slug": "sante-individuelle"
+        },
+        {
+          "label": "Protection collective de l'entreprise",
+          "text": "mettre en place des contrats de santé et de prévoyance pour vos salariés, ou pour une catégorie d'entre eux, et protéger l'entreprise elle-même contre la perte d'un dirigeant ou d'un associé clé.",
+          "slug": "protection-collective-entreprise"
+        },
+        {
+          "label": "Épargne salariale",
+          "text": "associer vos équipes, et vous-même en tant que dirigeant, aux résultats de l'entreprise grâce au plan d'épargne entreprise et au PER collectif, dans un cadre social et fiscal spécifique.",
+          "slug": "epargne-salariale"
+        }
+      ],
+      "title": "Protéger les vôtres et votre activité",
+      "intro": "Un patrimoine se construit dans la durée ; il peut être fragilisé en un instant par un arrêt de travail, une invalidité ou un décès. Les régimes obligatoires ne couvrent qu'une partie de ces risques, en particulier pour les dirigeants et les professions libérales. Nous analysons vos garanties existantes, identifions les écarts entre votre niveau de protection et vos besoins réels, puis sélectionnons auprès d'assureurs partenaires les solutions qui les comblent, pour vous, votre famille et votre entreprise.",
+      "warning": "les garanties, leurs exclusions et leurs délais de carence varient selon les contrats et les assureurs. Les conditions d'adhésion peuvent dépendre de votre âge, de votre état de santé et de votre activité.",
+      "slug": "protection-prevoyance",
+      "name": "Protection & prévoyance",
+      "products": [
+        {
+          "blocks": [
+            {
+              "title": "Les garanties",
+              "items": [
+                {
+                  "label": "L'incapacité de travail",
+                  "text": "des indemnités journalières pour maintenir vos revenus pendant un arrêt de travail"
+                },
+                {
+                  "label": "L'invalidité",
+                  "text": "une rente si votre état de santé vous empêche durablement d'exercer votre activité"
+                },
+                {
+                  "label": "Le décès",
+                  "text": "un capital ou une rente versés à vos proches, y compris sous la forme d'une rente d'éducation pour vos enfants ou d'une rente pour votre conjoint"
+                },
+                {
+                  "label": "Les frais professionnels",
+                  "text": "pour les indépendants, la prise en charge des frais fixes de leur activité pendant un arrêt."
+                }
+              ]
+            },
+            {
+              "title": "Un cadre fiscal pour les indépendants",
+              "text": "Pour les travailleurs non salariés, les cotisations de certains contrats de prévoyance peuvent être déduites du bénéfice imposable, dans une limite fixée par la loi."
+            }
+          ],
+          "title": "La prévoyance, préserver vos revenus et protéger vos proches",
+          "intro": "Un arrêt de travail prolongé, une invalidité ou un décès peuvent remettre en cause, en quelques mois, l'équilibre financier d'une famille. Les régimes obligatoires n'en couvrent qu'une partie, souvent modeste pour les dirigeants, les professions libérales et les cadres dont les revenus sont élevés. La prévoyance individuelle complète cette protection, au niveau que vous choisissez.",
+          "forWhom": "La prévoyance individuelle s'adresse en priorité aux dirigeants, aux professions libérales et aux indépendants, ainsi qu'à toute personne dont la famille dépend de ses revenus ou qui a souscrit des emprunts importants.",
+          "accompaniment": [
+            "l'audit de vos garanties existantes, obligatoires et facultatives",
+            "le calcul de vos besoins réels en cas d'arrêt de travail, d'invalidité ou de décès",
+            "la sélection du contrat auprès de nos assureurs partenaires, après comparaison des garanties, des exclusions et des délais de franchise",
+            "la rédaction de la clause bénéficiaire",
+            "la révision de vos garanties à chaque évolution de votre situation"
+          ],
+          "warning": "Les garanties, les exclusions et les délais de franchise varient selon les contrats. L'adhésion peut être soumise à des formalités médicales et les conditions dépendent de votre âge, de votre état de santé et de votre profession.",
+          "slug": "prevoyance-individuelle",
+          "name": "Prévoyance individuelle"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Une couverture sur mesure",
+              "text": "Les contrats proposent différents niveaux de garanties, poste par poste : soins courants, hospitalisation, dentaire, optique, médecines douces. Ils peuvent couvrir l'ensemble de votre famille et inclure des services d'assistance."
+            },
+            {
+              "title": "Pour les indépendants",
+              "text": "Les cotisations de certains contrats peuvent être déduites du bénéfice imposable, dans une limite fixée par la loi."
+            }
+          ],
+          "title": "Une complémentaire santé à la mesure de vos besoins",
+          "intro": "Les remboursements de l'Assurance maladie laissent souvent une part importante à votre charge, en particulier pour les dépassements d'honoraires, l'hospitalisation, le dentaire ou l'optique. Une complémentaire santé bien choisie couvre ces dépenses au niveau qui vous convient, sans payer pour des garanties dont vous n'avez pas besoin.",
+          "forWhom": "Cette solution s'adresse aux personnes qui ne bénéficient pas d'une mutuelle d'entreprise ou souhaitent la compléter : indépendants, professions libérales, dirigeants non salariés, retraités.",
+          "accompaniment": [
+            "l'analyse de vos besoins et de ceux de votre famille",
+            "la comparaison des contrats et des niveaux de garanties",
+            "la sélection du contrat auprès de nos assureurs partenaires",
+            "le réexamen de votre couverture à chaque changement de situation"
+          ],
+          "warning": "Les garanties, les plafonds de remboursement et les délais d'attente varient selon les contrats. La cotisation dépend notamment de votre âge et du niveau de garanties choisi.",
+          "slug": "sante-individuelle",
+          "name": "Santé individuelle"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Pour vos salariés",
+              "items": [
+                {
+                  "label": "La santé collective",
+                  "text": "une complémentaire santé que l'entreprise doit proposer à ses salariés et dont elle finance une partie"
+                },
+                {
+                  "label": "La prévoyance collective",
+                  "text": "des garanties en cas d'arrêt de travail, d'invalidité ou de décès, obligatoires pour certaines catégories de salariés selon votre convention collective."
+                }
+              ],
+              "after": [
+                "Ces contrats bénéficient d'un cadre social et fiscal favorable lorsqu'ils respectent les conditions prévues par la réglementation."
+              ]
+            },
+            {
+              "title": "Pour l'entreprise",
+              "items": [
+                {
+                  "label": "L'assurance homme clé",
+                  "text": "un capital versé à l'entreprise en cas de décès ou d'invalidité d'une personne dont dépend son activité"
+                },
+                {
+                  "label": "L'assurance croisée d'associés",
+                  "text": "un capital qui permet aux associés survivants de racheter les parts du défunt à ses héritiers, et de préserver ainsi l'équilibre du capital"
+                },
+                {
+                  "label": "La garantie des frais généraux",
+                  "text": "la prise en charge des charges fixes de l'entreprise pendant l'arrêt de travail du dirigeant."
+                }
+              ]
+            }
+          ],
+          "title": "Protéger vos équipes et la pérennité de votre entreprise",
+          "intro": "En tant que dirigeant, vous êtes responsable de la protection de vos salariés, mais aussi de la continuité de votre entreprise. Des contrats collectifs bien conçus répondent à vos obligations légales et conventionnelles, renforcent l'attractivité de l'entreprise et la protègent face aux aléas qui toucheraient ses personnes clés.",
+          "forWhom": "Ces solutions s'adressent aux chefs d'entreprise, quelle que soit la taille de leur société, ainsi qu'aux associés qui souhaitent organiser la continuité de leur entreprise.",
+          "accompaniment": [
+            "l'audit de vos contrats existants et de vos obligations conventionnelles",
+            "la définition des garanties adaptées à vos équipes et à votre budget",
+            "la sélection des contrats auprès de nos assureurs partenaires",
+            "la mise en place des formalités nécessaires au régime social et fiscal des contrats",
+            "le suivi des contrats et leur adaptation à l'évolution de l'entreprise"
+          ],
+          "warning": "Les garanties, les exclusions et les conditions d'adhésion varient selon les contrats. Le régime social et fiscal des contrats collectifs suppose le respect de conditions précises de mise en place.",
+          "slug": "protection-collective-entreprise",
+          "name": "Protection collective de l'entreprise"
+        },
+        {
+          "blocks": [
+            {
+              "title": "Les dispositifs",
+              "items": [
+                {
+                  "label": "L'intéressement",
+                  "text": "une prime liée à l'atteinte d'objectifs ou aux performances de l'entreprise, mise en place par accord"
+                },
+                {
+                  "label": "La participation",
+                  "text": "une redistribution d'une partie des bénéfices, obligatoire au-delà d'un certain effectif et facultative en dessous"
+                },
+                {
+                  "label": "Le plan d'épargne entreprise (PEE)",
+                  "text": "il recueille les primes et les versements volontaires, que l'entreprise peut compléter par un abondement ; les sommes sont en principe disponibles après cinq ans"
+                },
+                {
+                  "label": "Le PER collectif",
+                  "text": "il prépare la retraite des salariés et du dirigeant, avec une sortie en capital ou en rente."
+                }
+              ]
+            },
+            {
+              "title": "Un cadre favorable",
+              "text": "Les sommes versées au titre de l'intéressement, de la participation et de l'abondement sont exonérées de cotisations sociales et, lorsqu'elles sont placées sur un plan, d'impôt sur le revenu, dans des limites fixées par la loi. Elles restent soumises à la CSG et à la CRDS."
+            }
+          ],
+          "title": "L'épargne salariale, partager la réussite de votre entreprise",
+          "intro": "L'épargne salariale permet d'associer vos salariés aux résultats de l'entreprise, dans un cadre social et fiscal plus favorable qu'une augmentation de salaire. Dans les entreprises de taille petite ou moyenne, le dirigeant peut lui-même en bénéficier : elle devient alors un outil de rémunération et de constitution de patrimoine.",
+          "forWhom": "L'épargne salariale s'adresse aux chefs d'entreprise qui souhaitent fidéliser leurs équipes, optimiser leur propre rémunération ou répondre à leurs obligations légales.",
+          "accompaniment": [
+            "l'étude des dispositifs adaptés à votre entreprise et à vos objectifs",
+            "la simulation de leur coût pour l'entreprise et de leur intérêt pour vous et vos salariés",
+            "la sélection du teneur de compte et des fonds proposés",
+            "l'accompagnement dans la rédaction et le dépôt des accords",
+            "le conseil à vos salariés sur le choix de leurs placements"
+          ],
+          "warning": "Les sommes investies sur les plans sont en principe indisponibles pendant la durée prévue, sauf cas de déblocage anticipé. Les fonds investis en actions présentent un risque de perte en capital. La réglementation applicable peut évoluer.",
+          "slug": "epargne-salariale",
+          "name": "Épargne salariale"
+        }
+      ]
+    }
+  ],
+  "mentions": {
+    "blocks": [
+      {
+        "title": "Directeur de la publication",
+        "text": "Monsieur Emmanuel SALÉ, Président de HEMERE CAPITAL."
+      },
+      {
+        "title": "Hébergeur",
+        "text": "Infomaniak Network SA, rue Eugène-Marziano 25, 1227 Les Acacias (Genève), Suisse. Site : www.infomaniak.com."
+      },
+      {
+        "title": "Statuts réglementaires",
+        "text": "HEMERE CAPITAL est immatriculée à l'ORIAS (www.orias.fr) sous le numéro 25002145, en qualité de :",
+        "items": [
+          {
+            "text": "Conseiller en investissements financiers (CIF), adhérent de la Chambre nationale des conseils en gestion de patrimoine (CNCGP), association agréée par l'Autorité des marchés financiers (AMF)"
+          },
+          {
+            "text": "Courtier en assurance ou en réassurance, adhérent de la CNCGP, association professionnelle agréée par l'Autorité de contrôle prudentiel et de résolution (ACPR)"
+          },
+          {
+            "text": "Courtier en opérations de banque et en services de paiement, adhérent de la CNCGP."
+          }
+        ]
+      },
+      {
+        "title": "Transactions immobilières",
+        "text": "carte professionnelle « Transactions sur immeubles et fonds de commerce » n° CPI 7501 2025 000 000 156, délivrée par la CCI de Paris Île-de-France. Le cabinet ne peut recevoir aucun fonds, effet ou valeur."
+      },
+      {
+        "title": "Garantie financière et responsabilité civile professionnelle",
+        "text": "conformes aux articles L512-6 et L512-7 du Code des assurances, souscrites auprès de MMA IARD Assurances Mutuelles, 160 rue Henri Champion, 72030 Le Mans Cedex, sous la police n° 118.263.166."
+      },
+      {
+        "title": "Réclamations et médiation",
+        "text": "toute réclamation peut être adressée au cabinet par courrier ou à contact@hemere-capital.fr. En cas de désaccord, vous pouvez saisir gratuitement le médiateur compétent, selon l'activité concernée :",
+        "items": [
+          {
+            "label": "Pour le conseil en investissements financiers",
+            "text": "le Médiateur de l'Autorité des marchés financiers, 17 place de la Bourse, 75082 Paris Cedex 02, formulaire en ligne sur www.amf-france.org/le-mediateur"
+          },
+          {
+            "text": "Pour les autres activités (assurance, opérations de banque, immobilier) : le médiateur de la consommation recommandé par la CNCGP, le Centre de médiation et d'arbitrage de Paris (CMAP), service Médiation de la consommation, 39 avenue Franklin D. Roosevelt, 75008 Paris, consommation@cmap.fr, www.mediateur-conso.cmap.fr."
+          }
+        ],
+        "after": [
+          "Le médiateur peut être saisi après une réclamation écrite restée sans réponse satisfaisante auprès du cabinet."
+        ]
+      },
+      {
+        "title": "Propriété intellectuelle",
+        "text": "l'ensemble des contenus de ce site (textes, images, logos, éléments graphiques) est la propriété de HEMERE CAPITAL ou de ses partenaires. Toute reproduction, totale ou partielle, sans autorisation écrite préalable est interdite."
+      },
+      {
+        "title": "Données personnelles",
+        "text": "les données collectées sur ce site sont traitées conformément au règlement général sur la protection des données (RGPD). Pour en savoir plus et exercer vos droits, consultez notre politique de confidentialité."
+      }
+    ],
+    "title": "HEMERE CAPITAL, Mentions Légales",
+    "intro": "HEMERE CAPITAL est une société par actions simplifiée au capital de 10 000 €, immatriculée au RCS de Paris sous le numéro 938 743 234. Siège social : 66 avenue des Champs-Élysées, 75008 Paris. Téléphone : 07 60 55 64 38. E-mail : contact@hemere-capital.fr. Site : hemere-capital.fr.",
+    "warning": "les informations présentées sur ce site sont fournies à titre indicatif et ne constituent ni un conseil personnalisé, ni une offre ou une sollicitation d'achat ou de vente. Tout investissement comporte des risques, notamment de perte en capital. Les performances passées ne préjugent pas des performances futures."
+  },
+  "confidentialite": {
+    "blocks": [
+      {
+        "title": "Responsable du traitement",
+        "text": "HEMERE CAPITAL, SAS immatriculée au RCS de Paris sous le numéro 938 743 234 ; 66 avenue des Champs-Élysées, 75008 Paris. Contact pour toute question relative à vos données : contact@hemere-capital.fr."
+      },
+      {
+        "title": "Les données que nous recueillons",
+        "items": [
+          {
+            "label": "Via le formulaire de contact",
+            "text": "civilité, nom, prénom, e-mail, téléphone, code postal ou pays de résidence, situation professionnelle, sujet de votre demande, disponibilités et message"
+          },
+          {
+            "label": "Via l'inscription à notre lettre d'information",
+            "text": "votre adresse e-mail"
+          },
+          {
+            "label": "Lors de votre navigation",
+            "text": "des données techniques (adresse IP, type de navigateur, pages consultées), selon vos choix en matière de cookies."
+          }
+        ],
+        "after": [
+          "Nous vous invitons à ne pas transmettre par le formulaire d'informations sensibles, comme des données de santé ou des détails de comptes."
+        ]
+      },
+      {
+        "title": "Pourquoi nous les utilisons",
+        "table": [
+          {
+            "purpose": "Répondre à votre demande et organiser un rendez-vous",
+            "basis": "Mesures précontractuelles prises à votre demande"
+          },
+          {
+            "purpose": "Vous adresser notre lettre d'information",
+            "basis": "Votre consentement, retirable à tout moment"
+          },
+          {
+            "purpose": "Mesurer l'audience et améliorer le site",
+            "basis": "Votre consentement, sauf outils exemptés"
+          },
+          {
+            "purpose": "Assurer la sécurité du site",
+            "basis": "Notre intérêt légitime"
+          }
+        ],
+        "after": [
+          "Si vous devenez client, vos données sont ensuite traitées dans le cadre de notre relation contractuelle et de nos obligations réglementaires (connaissance client, lutte contre le blanchiment des capitaux et le financement du terrorisme). Ces traitements vous sont présentés lors de l'entrée en relation."
+        ]
+      },
+      {
+        "title": "Combien de temps nous les conservons",
+        "items": [
+          {
+            "label": "Demandes de contact sans suite",
+            "text": "trois ans à compter de notre dernier échange"
+          },
+          {
+            "label": "Inscription à la lettre d'information",
+            "text": "jusqu'à votre désinscription"
+          },
+          {
+            "label": "Cookies et choix de consentement",
+            "text": "treize mois au plus pour les cookies, six mois pour la mémorisation de vos choix."
+          }
+        ]
+      },
+      {
+        "title": "Qui y a accès",
+        "text": "Vos données sont destinées aux seules équipes de HEMERE CAPITAL. Elles peuvent être confiées à nos prestataires techniques (hébergement du site, envoi d'e-mails, espace client sécurisé), qui agissent sur nos instructions et sont tenus à la confidentialité. Nous ne vendons ni ne louons vos données."
+      },
+      {
+        "title": "Vos droits",
+        "text": "Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données, ainsi que du droit de retirer votre consentement à tout moment et de définir des directives relatives à leur sort après votre décès. Pour les exercer, écrivez-nous à contact@hemere-capital.fr ou au 66 avenue des Champs-Élysées, 75008 Paris, en précisant votre demande. Nous vous répondons dans un délai d'un mois. Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (www.cnil.fr)."
+      },
+      {
+        "title": "Sécurité",
+        "text": "Nous mettons en œuvre des mesures techniques et organisationnelles adaptées pour protéger vos données contre tout accès non autorisé, perte ou altération : connexion chiffrée, accès restreint, prestataires sélectionnés."
+      }
+    ],
+    "title": "Politique de confidentialité",
+    "intro": "La confidentialité est au cœur de notre métier. Cette politique vous explique quelles données personnelles nous recueillons sur ce site, pour quelles raisons, combien de temps nous les conservons et comment exercer vos droits, conformément au règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés."
+  },
+  "cookies": {
+    "blocks": [
+      {
+        "title": "Les cookies utilisés sur ce site",
+        "items": [
+          {
+            "label": "Cookies strictement nécessaires",
+            "text": "indispensables au fonctionnement du site et à la mémorisation de vos choix ; ils ne requièrent pas votre consentement."
+          },
+          {
+            "label": "Cookies de mesure d'audience",
+            "text": "ils nous permettent de connaître la fréquentation du site et d'en améliorer le contenu ; ils ne sont déposés qu'avec votre accord, sauf s'ils sont configurés pour être exemptés de consentement."
+          },
+          {
+            "label": "Cookies de services tiers",
+            "text": "liés par exemple à l'affichage d'une carte, d'une vidéo ou d'un outil de prise de rendez-vous ; ils ne sont déposés qu'avec votre accord."
+          }
+        ]
+      },
+      {
+        "title": "Votre consentement",
+        "text": "Lors de votre première visite, un bandeau vous permet d'accepter ou de refuser les cookies, aussi simplement dans un cas que dans l'autre. Votre choix est conservé six mois. Vous pouvez le modifier à tout moment grâce au lien « Gérer mes cookies » présent en bas de chaque page. Refuser les cookies n'empêche pas de consulter le site."
+      },
+      {
+        "title": "Paramétrer votre navigateur",
+        "text": "Vous pouvez également configurer votre navigateur pour bloquer ou supprimer les cookies. Certaines fonctionnalités du site pourraient alors ne plus fonctionner correctement."
+      }
+    ],
+    "title": "Gestion des cookies",
+    "intro": "Qu'est-ce qu'un cookie ? Un cookie est un petit fichier déposé sur votre appareil lors de la consultation d'un site. Il permet, par exemple, de mémoriser vos préférences ou de mesurer la fréquentation des pages."
+  }
+}

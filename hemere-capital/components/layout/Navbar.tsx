@@ -3,181 +3,256 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, User, Shield } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowUpRight, ChevronDown, User } from "lucide-react";
 import { cn } from "@/lib/utils";
+import type { NavLink } from "@/lib/site";
 
-const navLinks = [
-  { name: "Accueil", href: "/" },
-  { name: "Services", href: "#services" },
-  { name: "Immobilier", href: "https://www.otaree.com/" },
-  { name: "Simulation", href: "#audit-v2" },
-  { name: "Agenda", href: "#agenda" },
-  { name: "Contact", href: "#contact" },
-];
+function isActive(pathname: string, href: string) {
+  const base = href.split("#")[0];
+  return base === "/" ? pathname === "/" : pathname.startsWith(base);
+}
 
-export function Navbar() {
+function DesktopDropdown({ link }: { link: NavLink }) {
+  const mega = link.children?.some((c) => c.children?.length);
+  return (
+    <div
+      className={cn(
+        "invisible absolute top-full z-50 pt-5 opacity-0 transition-all duration-300",
+        "translate-y-2 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100",
+        "group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100",
+        mega ? "left-1/2 -translate-x-[60%]" : "left-1/2 -translate-x-1/2",
+      )}
+    >
+      <div
+        className={cn(
+          "overflow-hidden rounded-[1.75rem] bg-white shadow-[0_30px_80px_-20px_rgba(49,62,69,0.35)] ring-1 ring-brand-blue-deep/5",
+          mega ? "w-[60rem]" : "w-80",
+        )}
+      >
+        {mega ? (
+          <div className="grid grid-cols-12">
+            <div className="col-span-4 flex flex-col justify-between bg-brand-blue-deep p-8 text-white">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-yellow">{link.name}</p>
+                <p className="mt-4 font-accent text-2xl leading-snug">
+                  Des solutions choisies pour <em>votre</em> stratégie, jamais l&apos;inverse.
+                </p>
+              </div>
+              <Link href={link.href} className="group/cta mt-8 inline-flex items-center gap-2 text-sm font-semibold text-brand-yellow">
+                Toutes les solutions
+                <ArrowUpRight className="h-4 w-4 transition-transform group-hover/cta:-translate-y-0.5 group-hover/cta:translate-x-0.5" />
+              </Link>
+            </div>
+            <div className="col-span-8 grid grid-cols-2 gap-x-8 gap-y-7 p-8">
+              {link.children!.map((cat) => (
+                <div key={cat.href}>
+                  <Link href={cat.href} className="mb-3 block text-sm font-semibold text-brand-blue-deep hover:text-brand-yellow-dark">
+                    {cat.name}
+                  </Link>
+                  <ul className="space-y-1.5">
+                    {cat.children?.map((p) => (
+                      <li key={p.href}>
+                        <Link href={p.href} className="text-[13px] text-brand-blue-muted transition-colors hover:text-brand-blue-deep">
+                          {p.name}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <ul className="p-3">
+            {link.children!.map((c) => (
+              <li key={c.href}>
+                <Link
+                  href={c.href}
+                  className="group/item flex items-center justify-between rounded-2xl px-4 py-3 text-sm text-brand-blue-main transition-colors hover:bg-brand-cream hover:text-brand-blue-deep"
+                >
+                  {c.name}
+                  <ArrowUpRight className="h-4 w-4 shrink-0 opacity-0 transition-opacity group-hover/item:opacity-100" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/** La navigation est passée par le layout serveur pour ne pas embarquer le contenu du site côté client. */
+export function Navbar({ links = [] }: { links?: NavLink[] }) {
+  const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [openSection, setOpenSection] = useState<string | null>(null);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-    };
-    window.addEventListener("scroll", handleScroll);
+    const handleScroll = () => setIsScrolled(window.scrollY > 40);
+    requestAnimationFrame(handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Bloque le défilement de la page derrière le menu plein écran
+  useEffect(() => {
+    document.body.style.overflow = mobileMenuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileMenuOpen]);
+
+  // Ferme le menu mobile à chaque navigation
+  const [prevPath, setPrevPath] = useState(pathname);
+  if (prevPath !== pathname) {
+    setPrevPath(pathname);
+    setMobileMenuOpen(false);
+  }
+
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 pt-6">
+    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-4">
       <div
         className={cn(
-          "max-w-7xl mx-auto flex items-center justify-between transition-all duration-300",
-          isScrolled
-            ? "bg-white/90 dark:bg-brand-blue-deep/90 backdrop-blur-md shadow-lg rounded-2xl px-6 py-2 lg:px-8 border border-white/20 dark:border-brand-blue-light/10"
-            : "bg-transparent px-4 lg:px-0 py-0"
+          "relative z-10 mx-auto flex items-center justify-between rounded-full transition-all duration-500 ease-out",
+          isScrolled || mobileMenuOpen
+            ? "max-w-6xl bg-white/90 py-1 pl-4 pr-2 shadow-[0_10px_40px_-15px_rgba(49,62,69,0.35)] ring-1 ring-brand-blue-deep/5 backdrop-blur-xl"
+            : "max-w-7xl bg-transparent py-2 pl-2 pr-2",
         )}
       >
         {/* Logo */}
-        <Link href="/" className="relative flex items-center group">
-          <div className="w-20 h-20 relative mr-3 transition-transform duration-300 group-hover:scale-110">
-            <Image
-              src="/HEMERE logo 200x200px-sRGB.png"
-              alt="Héméré Capital Logo"
-              fill
-              className="object-contain"
-            />
+        <Link href="/" className="relative flex items-center" aria-label="HEMERE CAPITAL, retour à l'accueil">
+          <div className={cn("relative transition-all duration-500", isScrolled ? "h-14 w-14" : "h-[72px] w-[72px]")}>
+            <Image src="/HEMERE logo 200x200px-sRGB.png" alt="HEMERE CAPITAL" fill priority sizes="72px" className="object-contain" />
           </div>
-          <span className={cn(
-            "font-bold text-xl tracking-tight transition-colors",
-            isScrolled ? "text-brand-blue-deep dark:text-white" : "text-white"
-          )}>
-            HEMERE <span className="text-brand-yellow font-accent font-normal italic">Capital</span>
-          </span>
         </Link>
 
-        {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center space-x-8">
-          {navLinks.map((link) => (
-            <Link
-              key={link.name}
-              href={link.href}
-              target={link.href.startsWith("http") ? "_blank" : undefined}
-              rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className={cn(
-                "text-sm font-medium hover:text-brand-yellow transition-colors relative group",
-                isScrolled ? "text-brand-blue-deep/80 dark:text-white/80" : "text-white/90"
-              )}
-            >
-              {link.name}
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-yellow transition-all duration-300 group-hover:w-full" />
-            </Link>
-          ))}
-          <Link
-            href="/admin"
-            className={cn(
-              "group flex items-center space-x-4 text-[11px] font-bold uppercase tracking-[0.2em] transition-all",
-              isScrolled ? "text-brand-blue-deep" : "text-white"
-            )}
-          >
-            <span className="relative">
-              Espace Admin
-              <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-brand-yellow transition-all duration-500 group-hover:w-full" />
-            </span>
-            <div className="w-9 h-9 rounded-full border border-brand-yellow/30 flex items-center justify-center group-hover:bg-brand-yellow group-hover:border-brand-yellow transition-all duration-300">
-              <Shield className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
-            </div>
-          </Link>
-
-          <Link
-            href="https://my.wizio.fr/"
-            target="blank"
-            className={cn(
-              "group flex items-center space-x-4 text-[11px] font-bold uppercase tracking-[0.2em] transition-all",
-              isScrolled ? "text-brand-blue-deep" : "text-white"
-            )}
-          >
-            <span className="relative">
-              Espace Client
-              <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-brand-yellow transition-all duration-500 group-hover:w-full" />
-            </span>
-            <div className="w-9 h-9 rounded-full border border-brand-yellow/30 flex items-center justify-center group-hover:bg-brand-yellow group-hover:border-brand-yellow transition-all duration-300">
-              <User className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
-            </div>
-          </Link>
-
+        {/* Navigation desktop */}
+        <nav className="hidden items-center gap-1 xl:flex" aria-label="Navigation principale">
+          {links.map((link) => {
+            const active = isActive(pathname, link.href);
+            return (
+              <div key={link.href} className="group relative">
+                <Link
+                  href={link.href}
+                  aria-current={active ? "page" : undefined}
+                  className={cn(
+                    "relative flex items-center gap-1 rounded-full px-3.5 py-2 text-[14px] font-medium transition-colors",
+                    active ? "text-brand-blue-deep" : "text-brand-blue-deep/70 hover:text-brand-blue-deep",
+                  )}
+                >
+                  {link.name}
+                  {link.children && <ChevronDown className="h-3.5 w-3.5 opacity-60 transition-transform duration-300 group-hover:rotate-180" />}
+                  <span
+                    className={cn(
+                      "absolute inset-x-3.5 -bottom-0.5 h-px origin-left bg-brand-yellow-dark transition-transform duration-300",
+                      active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100",
+                    )}
+                  />
+                </Link>
+                {link.children && <DesktopDropdown link={link} />}
+              </div>
+            );
+          })}
         </nav>
 
-        {/* Mobile Menu Toggle */}
+        <div className="hidden items-center gap-2 xl:flex">
+          <Link
+            href="/espace-client"
+            className="flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-medium text-brand-blue-deep transition-colors hover:bg-brand-blue-deep/5"
+          >
+            <User className="h-4 w-4" />
+            Espace client
+          </Link>
+          <Link
+            href="/contact"
+            className="group/cta flex items-center gap-2 rounded-full bg-brand-blue-deep py-2 pl-5 pr-2 text-sm font-semibold text-white transition-colors hover:bg-brand-blue-main"
+          >
+            Nous contacter
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-yellow text-brand-blue-deep transition-transform duration-300 group-hover/cta:rotate-45">
+              <ArrowUpRight className="h-4 w-4" />
+            </span>
+          </Link>
+        </div>
+
+        {/* Bouton menu mobile */}
         <button
-          className={cn(
-            "lg:hidden p-2 transition-colors",
-            isScrolled ? "text-brand-blue-deep dark:text-white" : "text-white"
-          )}
+          className="flex h-12 items-center gap-3 rounded-full bg-brand-blue-deep pl-5 pr-4 text-sm font-medium text-white xl:hidden"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          aria-label={mobileMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+          aria-expanded={mobileMenuOpen}
         >
-          {mobileMenuOpen ? <X /> : <Menu />}
+          {mobileMenuOpen ? "Fermer" : "Menu"}
+          <span className="relative block h-3 w-5" aria-hidden>
+            <span className={cn("absolute left-0 h-px w-5 bg-current transition-all duration-300", mobileMenuOpen ? "top-1.5 rotate-45" : "top-0")} />
+            <span className={cn("absolute left-0 h-px w-5 bg-current transition-all duration-300", mobileMenuOpen ? "top-1.5 -rotate-45" : "top-3")} />
+          </span>
         </button>
       </div>
 
-      {/* Mobile Nav Overlay */}
+      {/* Menu mobile plein écran */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-white dark:bg-brand-blue-deep overflow-hidden mt-4 rounded-2xl shadow-xl border border-brand-blue-light/20"
+            initial={{ clipPath: "inset(0 0 100% 0)" }}
+            animate={{ clipPath: "inset(0 0 0% 0)" }}
+            exit={{ clipPath: "inset(0 0 100% 0)" }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            className="fixed inset-0 overflow-y-auto bg-brand-cream px-6 pt-28 pb-10 xl:hidden"
           >
-            <div className="flex flex-col p-6 space-y-4">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.name}
-                  href={link.href}
-                  target={link.href.startsWith("http") ? "_blank" : undefined}
-                  rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="text-lg font-medium text-brand-blue-deep dark:text-white hover:text-brand-yellow transition-colors"
+            <nav aria-label="Navigation mobile" className="mx-auto max-w-xl">
+              {links.map((link, i) => (
+                <motion.div
+                  key={link.href}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.15 + i * 0.05, duration: 0.4 }}
+                  className="border-b border-brand-blue-deep/10 py-4"
                 >
-                  {link.name}
-                </Link>
+                  <div className="flex items-center justify-between gap-4">
+                    <Link href={link.href} className="font-accent text-3xl text-brand-blue-deep">
+                      {link.name}
+                    </Link>
+                    {link.children && (
+                      <button
+                        className="flex h-10 w-10 items-center justify-center rounded-full border border-brand-blue-deep/15 text-brand-blue-deep"
+                        aria-label={`Afficher le sous-menu ${link.name}`}
+                        aria-expanded={openSection === link.href}
+                        onClick={() => setOpenSection(openSection === link.href ? null : link.href)}
+                      >
+                        <ChevronDown className={cn("h-5 w-5 transition-transform", openSection === link.href && "rotate-180")} />
+                      </button>
+                    )}
+                  </div>
+                  {link.children && openSection === link.href && (
+                    <ul className="mt-3 space-y-1">
+                      {link.children.map((c) => (
+                        <li key={c.href}>
+                          <Link href={c.href} className="block py-1.5 text-brand-blue-main">
+                            {c.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </motion.div>
               ))}
-              <Link
-                href="/admin"
-                className={cn(
-                  "group flex items-center space-x-4 text-[11px] font-bold uppercase tracking-[0.2em] transition-all",
-                  "text-brand-blue-deep dark:text-white"
-                )}
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                <span className="relative">
-                  Espace Admin
-                  <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-brand-yellow transition-all duration-500 group-hover:w-full" />
-                </span>
-                <div className="w-9 h-9 rounded-full border border-brand-yellow/30 flex items-center justify-center group-hover:bg-brand-yellow group-hover:border-brand-yellow transition-all duration-300">
-                  <Shield className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
-                </div>
-              </Link>
-
-              <Link
-                href="https://my.wizio.fr/"
-                target="blank"
-                className={cn(
-                  "group flex items-center space-x-4 text-[11px] font-bold uppercase tracking-[0.2em] transition-all",
-                  "text-brand-blue-deep dark:text-white"
-                )}
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                <span className="relative">
-                  Espace Client
-                  <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-brand-yellow transition-all duration-500 group-hover:w-full" />
-                </span>
-                <div className="w-9 h-9 rounded-full border border-brand-yellow/30 flex items-center justify-center group-hover:bg-brand-yellow group-hover:border-brand-yellow transition-all duration-300">
-                  <User className="w-4 h-4 group-hover:text-brand-blue-deep transition-colors" />
-                </div>
-              </Link>
-            </div>
+              <div className="mt-10 flex flex-col gap-3">
+                <Link href="/contact" className="flex items-center justify-between rounded-full bg-brand-blue-deep py-2 pl-6 pr-2 font-semibold text-white">
+                  Nous contacter
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-yellow text-brand-blue-deep">
+                    <ArrowUpRight className="h-5 w-5" />
+                  </span>
+                </Link>
+                <Link href="/espace-client" className="flex items-center justify-center gap-2 rounded-full border border-brand-blue-deep/20 px-6 py-3.5 font-semibold text-brand-blue-deep">
+                  <User className="h-4 w-4" />
+                  Espace client
+                </Link>
+              </div>
+            </nav>
           </motion.div>
         )}
       </AnimatePresence>

@@ -7,7 +7,7 @@
 @layer base {
   :root {
     /* Primary Yellows (Gold) */
-    --brand-yellow: #ffde95;
+    --brand-yellow: #f1ca73;
     --brand-yellow-dark: #f1ca73;
 
     /* Dominant Blues (Slate/Steel) */
@@ -23,6 +23,12 @@
 
     /* Layout */
     --padding-page: 2rem;
+
+    /*Ocre */
+    --brand-ocre: #BF4F30 ;
+
+    /* Beige (couleurs secondaires de la charte) : fonds clairs */
+    --brand-cream: #F6F1E7;
   }
 
   @media (prefers-color-scheme: dark) {
@@ -47,14 +53,14 @@
   h4,
   h5,
   h6 {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Poppins', arial;
     font-weight: 600;
     letter-spacing: -0.02em;
   }
 
   /* Times Italic Accent */
   .font-accent {
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Times', arial;
     font-style: italic;
   }
 
@@ -75,9 +81,11 @@
   --color-brand-blue-muted: var(--brand-blue-muted);
   --color-brand-blue-light: var(--brand-blue-light);
   --color-brand-blue-sky: var(--brand-blue-sky);
+  --color-brand-ocre: var(--brand-ocre);
+  --color-brand-cream: var(--brand-cream);
 
   --font-poppins: var(--font-poppins);
-  --font-accent: 'Times New Roman', Times, serif;
+  --font-accent: 'Times', arial&;
 
   --spacing-page: var(--padding-page);
 
@@ -189,6 +197,43 @@
   }
 }
 
+/* Défilement continu (bandeaux de mots-clés / autorités) */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+/* Entrées du bandeau d'accueil : en CSS pour que le contenu s'affiche même avant l'hydratation */
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(110%); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes unveil {
+  from { clip-path: inset(10% 10% 10% 10% round 2rem); opacity: 0.4; }
+  to { clip-path: inset(0 0 0 0 round 2rem); opacity: 1; }
+}
+
+.anim-rise { animation: rise-in 1s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-fade-up { animation: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-unveil { animation: unveil 1.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .anim-rise,
+  .anim-fade-up,
+  .anim-unveil { animation: none; }
+}
+
 .animate-fade-in {
   animation: fadeIn 0.8s ease-out forwards;
 }
@@ -228,7 +273,7 @@
   --sidebar-ring: oklch(0.708 0 0);
 }
 
-.dark {
+/* .dark {
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.205 0 0);
@@ -260,4 +305,4 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
-}
+} */
