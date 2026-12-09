@@ -40,7 +40,7 @@ const nextConfig: NextConfig = {
         destination: `/nos-solutions/${to}`,
         permanent: true,
       })),
-      { source: "/solutions/:slug", destination: "/nos-solutions", permanent: true },
+      { source: "/solutions/:slug([^.]+)", destination: "/nos-solutions", permanent: true },
     ];
   },
   poweredByHeader: false,
