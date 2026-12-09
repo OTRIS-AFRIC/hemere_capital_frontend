@@ -52,17 +52,18 @@ export function CookieBanner() {
   if (consent === "server" || (consent !== "none" && !reopened)) return null;
 
   return (
-    <div role="dialog" aria-label="Gestion des cookies" className="fixed inset-x-4 bottom-4 z-[60] mx-auto max-w-3xl rounded-2xl border border-brand-blue-light/30 bg-white p-6 shadow-2xl">
-      <p className="text-sm leading-relaxed text-brand-blue-main">
+    <div role="dialog" aria-label="Gestion des cookies" className="anim-fade-up fixed inset-x-3 bottom-3 z-[60] rounded-[1.75rem] bg-brand-blue-deep p-6 text-white shadow-[0_30px_80px_-20px_rgba(49,62,69,0.6)] sm:inset-x-auto sm:bottom-5 sm:left-5 sm:max-w-md">
+      <p className="mb-2 font-accent text-xl italic text-brand-yellow">Vos cookies, votre choix</p>
+      <p className="text-sm leading-relaxed text-white/70">
         Nous utilisons des cookies pour assurer le bon fonctionnement du site et, avec votre accord, mesurer sa fréquentation.
         Vous pouvez accepter ou refuser, et modifier votre choix à tout moment.{" "}
-        <Link href="/politique-de-confidentialite#cookies" className="underline hover:text-brand-blue-deep">En savoir plus</Link>
+        <Link href="/politique-de-confidentialite#cookies" className="text-white underline underline-offset-2 hover:text-brand-yellow">En savoir plus</Link>
       </p>
-      <div className="mt-4 flex flex-wrap justify-end gap-3">
-        <button onClick={() => choose("refused")} className="rounded-xl border border-brand-blue-deep/20 px-5 py-2.5 text-sm font-semibold text-brand-blue-deep hover:bg-brand-blue-deep/5">
+      <div className="mt-5 flex flex-wrap gap-2">
+        <button onClick={() => choose("refused")} className="flex-1 rounded-full border border-white/25 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
           Tout refuser
         </button>
-        <button onClick={() => choose("accepted")} className="rounded-xl border border-brand-blue-deep/20 px-5 py-2.5 text-sm font-semibold text-brand-blue-deep hover:bg-brand-blue-deep/5">
+        <button onClick={() => choose("accepted")} className="flex-1 rounded-full border border-white/25 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
           Tout accepter
         </button>
       </div>

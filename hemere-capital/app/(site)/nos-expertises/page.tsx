@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
-import { ItemList } from "@/components/site/DetailContent";
 import { FadeIn } from "@/components/motion/FadeIn";
+import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Nos expertises | HEMERE CAPITAL",
@@ -65,37 +65,115 @@ export default function ExpertisesPage() {
         title="Des expertises réunies autour d'un interlocuteur unique"
         crumbs={[{ name: "Nos expertises" }]}
       />
-      <section className="px-4 pt-20 md:px-8 lg:px-page">
-        <p className="mx-auto max-w-4xl text-lg leading-relaxed text-brand-blue-deep lg:text-xl">
-          Votre situation patrimoniale mêle le plus souvent des enjeux personnels, familiaux, professionnels et fiscaux. HEMERE
-          CAPITAL les aborde dans leur ensemble : nous réunissons autour de vous les expertises patrimoniales, financières et
-          juridiques que votre situation appelle, et votre conseiller dédié en assure la coordination. Il reste votre interlocuteur
-          direct, de la première analyse au suivi dans la durée.
-        </p>
+
+      {/* Introduction et sommaire des chapitres */}
+      <section className="bg-brand-cream px-4 pb-20 md:px-8 lg:px-page lg:pb-28">
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-12">
+          <FadeIn className="lg:col-span-8">
+            <p className="text-lg leading-relaxed text-brand-blue-deep sm:text-xl lg:text-[1.6rem] lg:leading-[1.55]">
+              Votre situation patrimoniale mêle le plus souvent des enjeux personnels, familiaux, professionnels et fiscaux. HEMERE
+              CAPITAL les aborde dans leur ensemble : nous réunissons autour de vous les expertises patrimoniales, financières et
+              juridiques que votre situation appelle, et votre conseiller dédié en assure la coordination.{" "}
+              <span className="font-accent italic text-brand-blue-muted">
+                Il reste votre interlocuteur direct, de la première analyse au suivi dans la durée.
+              </span>
+            </p>
+          </FadeIn>
+          <nav aria-label="Nos trois expertises" className="lg:col-span-4">
+            <ol className="border-t border-brand-blue-deep/15">
+              {SECTIONS.map((s, i) => (
+                <li key={s.id} className="border-b border-brand-blue-deep/15">
+                  <a href={`#${s.id}`} className="group flex items-baseline gap-4 py-5">
+                    <span className="font-accent text-lg text-brand-yellow-dark">0{i + 1}</span>
+                    <span className="flex-1 font-medium text-brand-blue-deep transition-transform duration-300 group-hover:translate-x-1">
+                      {s.title}
+                    </span>
+                    <ArrowDown className="h-4 w-4 text-brand-blue-muted transition-transform group-hover:translate-y-0.5" />
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        </div>
       </section>
 
-      {SECTIONS.map((s, i) => (
-        <section key={s.id} id={s.id} className="scroll-mt-24 px-4 py-16 md:px-8 lg:px-page">
-          <FadeIn className="mx-auto grid max-w-7xl gap-10 rounded-3xl border border-brand-blue-light/25 p-8 lg:grid-cols-12 lg:p-14">
-            <div className="lg:col-span-5">
-              <span className="font-accent text-5xl text-brand-yellow-dark">0{i + 1}</span>
-              <h2 className="mt-4 text-2xl font-bold text-brand-blue-deep lg:text-3xl">{s.title}</h2>
-              <p className="mt-6 leading-relaxed text-brand-blue-main">{s.text}</p>
-              {s.more && (
-                <Link href={s.more.href} className="mt-8 inline-flex items-center gap-2 rounded-xl bg-brand-blue-deep px-6 py-3 text-sm font-semibold text-white hover:bg-brand-blue-main">
-                  En savoir plus : {s.more.label} <ArrowRight className="h-4 w-4" />
-                </Link>
-              )}
-            </div>
-            <div className="lg:col-span-7">
-              {s.itemsTitle && <p className="mb-4 font-semibold text-brand-blue-deep">{s.itemsTitle} :</p>}
-              <ItemList items={s.items} />
-            </div>
-          </FadeIn>
-        </section>
-      ))}
+      {SECTIONS.map((s, i) => {
+        const dark = i === 1;
+        return (
+          <section
+            key={s.id}
+            id={s.id}
+            className={cn(
+              "relative scroll-mt-24 px-4 py-20 md:px-8 lg:px-page lg:py-28",
+              dark ? "z-10 -my-10 rounded-[2.5rem] bg-brand-blue-deep lg:rounded-[4rem]" : "bg-white",
+            )}
+          >
+            <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-12 lg:gap-16">
+              {/* Titre fixe pendant la lecture */}
+              <div className="lg:col-span-5">
+                <div className="lg:sticky lg:top-32">
+                  <span className={cn("font-accent text-7xl leading-none lg:text-8xl", dark ? "text-brand-yellow" : "text-brand-yellow-dark")}>
+                    0{i + 1}
+                  </span>
+                  <h2 className={cn("mt-6 text-3xl font-semibold leading-tight tracking-tight lg:text-[2.4rem]", dark ? "text-white" : "text-brand-blue-deep")}>
+                    {s.title}
+                  </h2>
+                  <p className={cn("mt-6 leading-relaxed", dark ? "text-white/70" : "text-brand-blue-main")}>{s.text}</p>
+                  {s.more && (
+                    <Link
+                      href={s.more.href}
+                      className={cn(
+                        "group mt-8 inline-flex items-center gap-3 rounded-full py-2 pl-6 pr-2 text-sm font-semibold",
+                        dark ? "bg-brand-yellow text-brand-blue-deep" : "bg-brand-blue-deep text-white",
+                      )}
+                    >
+                      {s.more.label}
+                      <span className={cn("flex h-9 w-9 items-center justify-center rounded-full transition-transform duration-300 group-hover:rotate-45", dark ? "bg-brand-blue-deep/10" : "bg-white/15")}>
+                        <ArrowUpRight className="h-4 w-4" />
+                      </span>
+                    </Link>
+                  )}
+                </div>
+              </div>
 
-      <div className="pb-16" />
+              {/* Contenu */}
+              <div className="lg:col-span-7">
+                <p className={cn("mb-6 text-xs font-semibold uppercase tracking-[0.3em]", dark ? "text-brand-yellow" : "text-brand-blue-muted")}>
+                  {s.itemsTitle ?? "Nous intervenons sur"}
+                </p>
+                <ul className="grid gap-3 sm:grid-cols-2">
+                  {s.items.map((it, k) => (
+                    <li key={k}>
+                      <FadeIn
+                        delay={(k % 2) * 0.06}
+                        className={cn(
+                          "h-full rounded-[1.5rem] p-6 transition-colors duration-300",
+                          dark ? "bg-white/[0.06] hover:bg-white/[0.1]" : "bg-brand-cream hover:bg-[#EFE6D3]",
+                        )}
+                      >
+                        <span className={cn("font-accent text-sm", dark ? "text-brand-yellow" : "text-brand-yellow-dark")}>
+                          {String(k + 1).padStart(2, "0")}
+                        </span>
+                        {"label" in it && it.label ? (
+                          <>
+                            <p className={cn("mt-3 font-semibold leading-snug", dark ? "text-white" : "text-brand-blue-deep")}>{it.label}</p>
+                            <p className={cn("mt-2 text-sm leading-relaxed first-letter:uppercase", dark ? "text-white/65" : "text-brand-blue-main")}>
+                              {it.text}
+                            </p>
+                          </>
+                        ) : (
+                          <p className={cn("mt-3 font-medium leading-snug", dark ? "text-white" : "text-brand-blue-deep")}>{it.text}</p>
+                        )}
+                      </FadeIn>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </section>
+        );
+      })}
+
       <CtaBand />
     </>
   );

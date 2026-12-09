@@ -127,3 +127,14 @@ export const PAGE_IMAGES: Record<string, string> = {
   "transmission-de-votre-patrimoine": "/transmission-patrimoniale.avif",
 };
 
+
+/** Photo représentant chaque catégorie de solutions. */
+export const CATEGORY_IMAGES: Record<string, string> = {
+  "placements-financiers": "/a-vieportrait.jpg",
+  "placements-immobiliers": "/scpi.jpg",
+  "non-cote-private-equity": "/1123.jpg",
+  "protection-prevoyance": "/solutions/prevoyance.jpg",
+};
+
+/** Première phrase d'un texte, pour les accroches courtes. */
+export const firstSentence = (text: string) => text.match(/^.+?[.!?](\s|$)/)?.[0].trim() ?? text;

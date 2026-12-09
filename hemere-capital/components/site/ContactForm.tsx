@@ -12,7 +12,7 @@ const SLOTS = ["Matin", "Midi", "Après-midi", "Fin de journée"];
 const SOURCES = ["Recommandation", "Recherche internet", "Réseaux sociaux", "Événement", "Autre"];
 
 const field =
-  "h-12 w-full rounded-xl border border-brand-blue-light/40 bg-white px-4 text-brand-blue-deep outline-none transition-colors placeholder:text-brand-blue-muted/60 focus:border-brand-yellow-dark";
+  "h-13 w-full rounded-2xl border border-transparent bg-brand-cream px-5 text-brand-blue-deep outline-none transition-all placeholder:text-brand-blue-muted/60 focus:border-brand-yellow-dark focus:bg-white focus:ring-4 focus:ring-brand-yellow/20";
 
 function Label({ children, required, htmlFor }: { children: React.ReactNode; required?: boolean; htmlFor?: string }) {
   return (
@@ -74,7 +74,7 @@ export function ContactForm() {
 
   if (status.kind === "sent") {
     return (
-      <div className="flex flex-col items-center rounded-3xl border border-brand-blue-light/25 p-12 text-center">
+      <div className="flex flex-col items-center rounded-[1.75rem] bg-brand-cream p-12 text-center">
         <CheckCircle2 className="h-12 w-12 text-brand-yellow-dark" />
         <p className="mt-6 text-xl font-semibold text-brand-blue-deep">Merci, votre demande a bien été transmise.</p>
         <p className="mt-3 text-brand-blue-main">Un conseiller reviendra vers vous dans les meilleurs délais pour convenir de votre premier rendez-vous.</p>
@@ -90,10 +90,10 @@ export function ContactForm() {
         <legend className="mb-2 block text-sm font-medium text-brand-blue-deep">
           Vous êtes<span className="text-brand-yellow-dark"> *</span>
         </legend>
-        <div className="flex gap-6">
+        <div className="flex flex-wrap gap-3">
           {["Madame", "Monsieur"].map((c) => (
-            <label key={c} className="flex items-center gap-2 text-brand-blue-main">
-              <input type="radio" name="civility" value={c} required className="accent-brand-blue-deep" /> {c}
+            <label key={c} className="flex cursor-pointer items-center gap-2 rounded-full border border-brand-blue-deep/15 px-5 py-2.5 text-sm text-brand-blue-main transition-colors has-[:checked]:border-brand-blue-deep has-[:checked]:bg-brand-blue-deep has-[:checked]:text-white has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand-yellow/40">
+              <input type="radio" name="civility" value={c} required className="sr-only" /> {c}
             </label>
           ))}
         </div>
@@ -147,8 +147,8 @@ export function ContactForm() {
         <legend className="mb-2 block text-sm font-medium text-brand-blue-deep">Vos disponibilités</legend>
         <div className="flex flex-wrap gap-3">
           {SLOTS.map((s) => (
-            <label key={s} className="flex cursor-pointer items-center gap-2 rounded-xl border border-brand-blue-light/40 px-4 py-2 text-sm text-brand-blue-main has-[:checked]:border-brand-yellow-dark has-[:checked]:bg-brand-yellow/20">
-              <input type="checkbox" name="slots" value={s} className="accent-brand-blue-deep" /> {s}
+            <label key={s} className="flex cursor-pointer items-center gap-2 rounded-full border border-brand-blue-deep/15 px-5 py-2.5 text-sm text-brand-blue-main transition-colors has-[:checked]:border-brand-blue-deep has-[:checked]:bg-brand-blue-deep has-[:checked]:text-white has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand-yellow/40">
+              <input type="checkbox" name="slots" value={s} className="sr-only" /> {s}
             </label>
           ))}
         </div>
@@ -184,10 +184,12 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status.kind === "sending"}
-        className="inline-flex items-center gap-3 rounded-xl bg-brand-blue-deep px-10 py-4 font-semibold text-white transition-colors hover:bg-brand-blue-main disabled:opacity-60"
+        className="group inline-flex items-center gap-3 rounded-full bg-brand-blue-deep py-2 pl-7 pr-2 font-semibold text-white transition-colors hover:bg-brand-blue-main disabled:opacity-60"
       >
-        {status.kind === "sending" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
         Envoyer ma demande
+        <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-yellow text-brand-blue-deep transition-transform duration-300 group-hover:rotate-12">
+          {status.kind === "sending" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
+        </span>
       </button>
 
       <p className="text-xs leading-relaxed text-brand-blue-muted">

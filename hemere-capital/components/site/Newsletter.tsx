@@ -24,13 +24,13 @@ export function Newsletter() {
   }
 
   return (
-    <div className="rounded-3xl bg-brand-blue-deep p-8 text-white lg:p-12">
-      <p className="text-xs font-bold uppercase tracking-[0.25em] text-brand-yellow">Recevoir nos publications patrimoniales</p>
+    <div className="rounded-[2rem] bg-brand-blue-deep p-8 text-white lg:rounded-[2.5rem] lg:p-14">
+      <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-yellow">Recevoir nos publications patrimoniales</p>
       <p className="mt-4 max-w-xl text-white/75">
         Abonnez-vous à notre lettre d&apos;information pour suivre l&apos;actualité fiscale, financière et patrimoniale.
       </p>
       {state === "done" ? (
-        <p role="status" className="mt-8 rounded-xl bg-white/10 p-4 text-sm">
+        <p role="status" className="mt-8 rounded-2xl bg-white/10 p-4 text-sm">
           Merci, votre inscription est bien enregistrée. Vous pouvez vous désinscrire à tout moment grâce au lien présent dans chaque envoi.
         </p>
       ) : (
@@ -43,9 +43,9 @@ export function Newsletter() {
               type="email"
               required
               placeholder="Votre adresse e-mail *"
-              className="h-12 flex-1 rounded-xl border border-white/20 bg-white/5 px-4 text-white outline-none placeholder:text-white/40 focus:border-brand-yellow"
+              className="h-13 flex-1 rounded-full border border-white/20 bg-white/5 px-6 text-white outline-none placeholder:text-white/40 focus:border-brand-yellow"
             />
-            <button type="submit" disabled={state === "sending"} className="h-12 rounded-xl bg-brand-yellow px-8 font-semibold text-brand-blue-deep hover:bg-brand-yellow-dark disabled:opacity-60">
+            <button type="submit" disabled={state === "sending"} className="h-13 rounded-full bg-brand-yellow px-8 font-semibold text-brand-blue-deep transition-colors hover:bg-brand-yellow-dark disabled:opacity-60">
               S&apos;inscrire
             </button>
           </div>

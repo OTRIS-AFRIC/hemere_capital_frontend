@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
-import { DetailContent, Prose } from "@/components/site/DetailContent";
+import { DetailLayout } from "@/components/site/DetailContent";
 import { FOCUS_PAGES, getFocus } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -30,9 +30,7 @@ export default async function FocusPage({ params }: Props) {
         tagline={focus.data.tagline}
         crumbs={[{ name: "Nos expertises", href: "/nos-expertises" }, { name: focus.name }]}
       />
-      <Prose>
-        <DetailContent page={focus.data} />
-      </Prose>
+      <DetailLayout page={focus.data} />
       <CtaBand />
     </>
   );

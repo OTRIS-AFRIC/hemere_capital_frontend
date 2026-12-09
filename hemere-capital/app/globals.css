@@ -26,6 +26,9 @@
 
     /*Ocre */
     --brand-ocre: #BF4F30 ;
+
+    /* Beige (couleurs secondaires de la charte) : fonds clairs */
+    --brand-cream: #F6F1E7;
   }
 
   @media (prefers-color-scheme: dark) {
@@ -79,6 +82,7 @@
   --color-brand-blue-light: var(--brand-blue-light);
   --color-brand-blue-sky: var(--brand-blue-sky);
   --color-brand-ocre: var(--brand-ocre);
+  --color-brand-cream: var(--brand-cream);
 
   --font-poppins: var(--font-poppins);
   --font-accent: 'Times', arial&;
@@ -191,6 +195,43 @@
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* Défilement continu (bandeaux de mots-clés / autorités) */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+/* Entrées du bandeau d'accueil : en CSS pour que le contenu s'affiche même avant l'hydratation */
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(110%); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes unveil {
+  from { clip-path: inset(10% 10% 10% 10% round 2rem); opacity: 0.4; }
+  to { clip-path: inset(0 0 0 0 round 2rem); opacity: 1; }
+}
+
+.anim-rise { animation: rise-in 1s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-fade-up { animation: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-unveil { animation: unveil 1.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .anim-rise,
+  .anim-fade-up,
+  .anim-unveil { animation: none; }
 }
 
 .animate-fade-in {

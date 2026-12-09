@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight } from "lucide-react";
+import { AlertTriangle } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
-import { Prose, SectionTitle, Warning } from "@/components/site/DetailContent";
+import { SectionTitle } from "@/components/site/DetailContent";
+import { ProductIndex } from "@/components/site/ProductIndex";
 import { FadeIn } from "@/components/motion/FadeIn";
-import { content, getCategory } from "@/lib/site";
+import { CATEGORY_IMAGES, content, getCategory, PAGE_IMAGES } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 type Props = { params: Promise<{ categorie: string }> };
 
@@ -25,46 +26,64 @@ export default async function CategoryPage({ params }: Props) {
   const cat = getCategory((await params).categorie);
   if (!cat) notFound();
 
+  const cover = CATEGORY_IMAGES[cat.slug];
+  const items = cat.cards.map((card, i) => ({
+    href: `/nos-solutions/${cat.slug}/${card.slug}`,
+    name: card.label ?? cat.products[i].name,
+    text: card.text,
+    image: PAGE_IMAGES[card.slug] ?? cover,
+  }));
+
   return (
     <>
-      <PageHero eyebrow={cat.name} title={cat.title} crumbs={[{ name: "Nos solutions", href: "/nos-solutions" }, { name: cat.name }]} />
-      <Prose className="pb-0 lg:pb-0">
-        <p className="text-lg leading-relaxed text-brand-blue-deep lg:text-xl">{cat.intro}</p>
-      </Prose>
+      <PageHero
+        eyebrow={cat.name}
+        title={cat.title}
+        image={cover}
+        crumbs={[{ name: "Nos solutions", href: "/nos-solutions" }, { name: cat.name }]}
+      />
 
-      <section className="px-4 py-16 md:px-8 lg:px-page">
+      <section className="bg-white px-4 py-20 md:px-8 lg:px-page lg:py-28">
         <div className="mx-auto max-w-7xl">
-          <SectionTitle>Notre sélection</SectionTitle>
-          <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {cat.cards.map((card, i) => (
-              <FadeIn key={card.slug} delay={i * 0.04}>
-                <Link
-                  href={`/nos-solutions/${cat.slug}/${card.slug}`}
-                  className="group flex h-full flex-col rounded-2xl border border-brand-blue-light/25 bg-white p-7 transition-all hover:-translate-y-1 hover:border-brand-yellow-dark hover:shadow-xl"
-                >
-                  <h3 className="text-lg font-semibold text-brand-blue-deep">{card.label ?? cat.products[i].name}</h3>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-brand-blue-main first-letter:uppercase">{card.text}</p>
-                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-blue-deep">
-                    Découvrir <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </span>
-                </Link>
-              </FadeIn>
-            ))}
+          <FadeIn className="grid gap-8 lg:grid-cols-12">
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-blue-muted lg:col-span-3 lg:pt-3">
+              En bref
+            </p>
+            <p className="text-lg leading-relaxed text-brand-blue-deep sm:text-xl lg:col-span-9 lg:text-[1.65rem] lg:leading-[1.55]">{cat.intro}</p>
+          </FadeIn>
+
+          <div className="mt-24 flex items-end justify-between gap-6">
+            <h2 className="text-3xl font-semibold tracking-tight text-brand-blue-deep lg:text-[2.6rem]">
+              Notre <span className="font-accent font-normal italic text-brand-blue-muted">sélection</span>
+            </h2>
+            <span className="hidden font-accent text-lg text-brand-blue-muted sm:block">{items.length} solutions</span>
+          </div>
+          <div className="mt-10">
+            <ProductIndex items={items} />
           </div>
         </div>
       </section>
 
-      <Prose className="pt-0 lg:pt-0">
-        <div className="space-y-8">
-          {cat.access && (
-            <div>
-              <SectionTitle>Comment y accéder ?</SectionTitle>
-              <p className="leading-relaxed text-brand-blue-main">{cat.access}</p>
-            </div>
-          )}
-          {cat.warning && <Warning title="Avertissement" text={cat.warning} />}
-        </div>
-      </Prose>
+      {(cat.access || cat.warning) && (
+        <section className="bg-brand-cream px-4 py-20 md:px-8 lg:px-page lg:py-24">
+          <div className={cn("mx-auto grid max-w-7xl gap-8", cat.access && cat.warning && "lg:grid-cols-2")}>
+            {cat.access && (
+              <FadeIn className="rounded-[1.75rem] bg-white p-8 lg:p-10">
+                <SectionTitle>Comment y accéder ?</SectionTitle>
+                <p className="leading-relaxed text-brand-blue-main">{cat.access}</p>
+              </FadeIn>
+            )}
+            {cat.warning && (
+              <FadeIn delay={0.1} className="rounded-[1.75rem] bg-brand-blue-deep p-8 lg:p-10">
+                <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.3em] text-brand-yellow">
+                  <AlertTriangle className="h-4 w-4" /> Avertissement
+                </p>
+                <p className="mt-5 text-sm leading-relaxed text-white/75">{cat.warning}</p>
+              </FadeIn>
+            )}
+          </div>
+        </section>
+      )}
       <CtaBand />
     </>
   );

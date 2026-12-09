@@ -31,7 +31,7 @@ export function UnsubscribeNewsletter({ token }: { token: string }) {
       <button
         onClick={unsubscribe}
         disabled={state === "sending"}
-        className="rounded-xl bg-brand-blue-deep px-8 py-3 font-semibold text-white hover:bg-brand-blue-main disabled:opacity-60"
+        className="rounded-full bg-brand-blue-deep px-8 py-3.5 font-semibold text-white transition-colors hover:bg-brand-blue-main disabled:opacity-60"
       >
         Me désinscrire
       </button>

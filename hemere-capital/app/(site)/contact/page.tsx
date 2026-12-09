@@ -19,28 +19,67 @@ const NEXT_STEPS = [
 export default function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Nous contacter" title="Échangeons sur votre situation" crumbs={[{ name: "Nous contacter" }]} />
-      <section className="px-4 py-20 md:px-8 lg:px-page">
-        <div className="mx-auto grid max-w-7xl gap-16 lg:grid-cols-12">
-          <div className="lg:col-span-7">
+      <PageHero
+        eyebrow="Nous contacter"
+        title="Échangeons sur votre situation"
+        tagline="Un premier entretien, sans engagement et sans frais."
+        crumbs={[{ name: "Nous contacter" }]}
+      />
+      <section className="bg-brand-cream px-3 pb-20 sm:px-4 md:px-8 lg:px-page lg:pb-28">
+        <div className="mx-auto grid max-w-7xl gap-4 lg:grid-cols-12">
+          {/* Formulaire */}
+          <div className="rounded-[2rem] bg-white p-6 sm:p-10 lg:col-span-7 lg:rounded-[2.5rem] lg:p-12">
+            <h2 className="mb-8 text-2xl font-semibold tracking-tight text-brand-blue-deep lg:text-3xl">
+              Écrivez-<span className="font-accent font-normal italic text-brand-blue-muted">nous</span>
+            </h2>
             <ContactForm />
           </div>
-          <aside className="space-y-10 lg:col-span-5">
-            <div className="rounded-3xl bg-brand-blue-deep p-8 text-white">
-              <h2 className="text-lg font-semibold">Ce qui se passe ensuite</h2>
-              <ol className="mt-6 space-y-5">
+
+          <aside className="flex flex-col gap-4 lg:col-span-5">
+            {/* Étapes suivantes */}
+            <div className="rounded-[2rem] bg-brand-blue-deep p-8 text-white lg:rounded-[2.5rem] lg:p-10">
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-yellow">Ce qui se passe ensuite</p>
+              <ol className="relative mt-8">
+                <span className="absolute top-3 bottom-3 left-[1.15rem] w-px bg-brand-yellow/40" aria-hidden />
                 {NEXT_STEPS.map((s, i) => (
-                  <li key={i} className="flex gap-4">
-                    <span className="font-accent text-2xl text-brand-yellow">{i + 1}</span>
-                    <span className="text-sm leading-relaxed text-white/75">{s}</span>
+                  <li key={i} className="relative pb-6 pl-14 last:pb-0">
+                    <span className="absolute top-0 left-0 flex h-[2.3rem] w-[2.3rem] items-center justify-center rounded-full border border-brand-yellow bg-brand-blue-deep font-accent text-brand-yellow">
+                      {i + 1}
+                    </span>
+                    <span className="block pt-1.5 text-sm leading-relaxed text-white/75">{s}</span>
                   </li>
                 ))}
               </ol>
             </div>
-            <div className="space-y-4 rounded-3xl border border-brand-blue-light/25 p-8 text-brand-blue-main">
-              <p className="flex items-center gap-3"><MapPin className="h-5 w-5 text-brand-yellow-dark" /> {CONTACT.address}</p>
-              <p className="flex items-center gap-3"><Phone className="h-5 w-5 text-brand-yellow-dark" /> <a href={CONTACT.phoneHref} className="hover:underline">{CONTACT.phone}</a></p>
-              <p className="flex items-center gap-3"><Mail className="h-5 w-5 text-brand-yellow-dark" /> <a href={`mailto:${CONTACT.email}`} className="hover:underline">{CONTACT.email}</a></p>
+
+            {/* Coordonnées */}
+            <div className="flex-1 rounded-[2rem] bg-white p-8 lg:rounded-[2.5rem] lg:p-10">
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-blue-muted">Nous joindre</p>
+              <ul className="mt-6 divide-y divide-brand-blue-deep/10">
+                {[
+                  { icon: Phone, label: CONTACT.phone, href: CONTACT.phoneHref },
+                  { icon: Mail, label: CONTACT.email, href: `mailto:${CONTACT.email}` },
+                  { icon: MapPin, label: CONTACT.address },
+                ].map(({ icon: Icon, label, href }) => {
+                  const inner = (
+                    <>
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-cream text-brand-yellow-dark transition-colors group-hover:bg-brand-yellow group-hover:text-brand-blue-deep">
+                        <Icon className="h-5 w-5" />
+                      </span>
+                      <span className="break-all text-brand-blue-deep sm:break-normal">{label}</span>
+                    </>
+                  );
+                  return (
+                    <li key={label}>
+                      {href ? (
+                        <a href={href} className="group flex items-center gap-4 py-4">{inner}</a>
+                      ) : (
+                        <p className="flex items-center gap-4 py-4">{inner}</p>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
             </div>
           </aside>
         </div>

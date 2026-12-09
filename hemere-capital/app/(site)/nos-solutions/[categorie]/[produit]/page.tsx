@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
-import { DetailContent, Prose } from "@/components/site/DetailContent";
+import { DetailLayout } from "@/components/site/DetailContent";
 import { content, getCategory, getProduct, PAGE_IMAGES } from "@/lib/site";
 
 type Props = { params: Promise<{ categorie: string; produit: string }> };
@@ -41,21 +41,20 @@ export default async function ProductPage({ params }: Props) {
           { name: page.name },
         ]}
       />
-      <Prose>
-        <DetailContent page={page} />
-        <nav className="mt-20 border-t border-brand-blue-light/25 pt-10" aria-label={`Autres solutions : ${cat.name}`}>
+      <DetailLayout page={page}>
+        <nav className="mt-20 border-t border-brand-blue-deep/10 pt-10" aria-label={`Autres solutions : ${cat.name}`}>
           <Link href={`/nos-solutions/${cat.slug}`} className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-blue-deep hover:text-brand-yellow-dark">
             <ArrowLeft className="h-4 w-4" /> {cat.name}
           </Link>
           <div className="flex flex-wrap gap-2">
             {others.map((o) => (
-              <Link key={o.slug} href={`/nos-solutions/${cat.slug}/${o.slug}`} className="rounded-full border border-brand-blue-light/40 px-4 py-2 text-sm text-brand-blue-main hover:border-brand-yellow-dark hover:text-brand-blue-deep">
+              <Link key={o.slug} href={`/nos-solutions/${cat.slug}/${o.slug}`} className="rounded-full border border-brand-blue-deep/15 px-4 py-2 text-sm text-brand-blue-main hover:border-brand-yellow-dark hover:text-brand-blue-deep">
                 {o.name}
               </Link>
             ))}
           </div>
         </nav>
-      </Prose>
+      </DetailLayout>
       <CtaBand />
     </>
   );
