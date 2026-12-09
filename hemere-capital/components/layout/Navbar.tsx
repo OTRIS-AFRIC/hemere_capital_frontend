@@ -113,65 +113,76 @@ export function Navbar({ links = [] }: { links?: NavLink[] }) {
     setMobileMenuOpen(false);
   }
 
+  // Logo au centre : la navigation est répartie de part et d'autre
+  const split = Math.ceil(links.length / 2) + 1;
+  const left = links.slice(0, split);
+  const right = links.slice(split);
+
+  const renderLink = (link: NavLink) => {
+    const active = isActive(pathname, link.href);
+    return (
+      <div key={link.href} className="group relative">
+        <Link
+          href={link.href}
+          aria-current={active ? "page" : undefined}
+          className={cn(
+            "relative flex items-center gap-1 rounded-full px-3 py-2 text-[14px] font-medium whitespace-nowrap transition-colors",
+            active ? "text-brand-blue-deep" : "text-brand-blue-deep/70 hover:text-brand-blue-deep",
+          )}
+        >
+          {link.name}
+          {link.children && <ChevronDown className="h-3.5 w-3.5 opacity-60 transition-transform duration-300 group-hover:rotate-180" />}
+          <span
+            className={cn(
+              "absolute inset-x-3 -bottom-0.5 h-px origin-left bg-brand-yellow-dark transition-transform duration-300",
+              active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100",
+            )}
+          />
+        </Link>
+        {link.children && <DesktopDropdown link={link} />}
+      </div>
+    );
+  };
+
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-4">
       <div
         className={cn(
-          "relative z-10 mx-auto flex items-center justify-between rounded-full transition-all duration-500 ease-out",
+          "relative z-10 mx-auto flex items-center justify-between rounded-full transition-all duration-500 ease-out xl:grid xl:grid-cols-[1fr_auto_1fr] xl:gap-4",
           isScrolled || mobileMenuOpen
-            ? "max-w-6xl bg-white/90 py-1 pl-4 pr-2 shadow-[0_10px_40px_-15px_rgba(49,62,69,0.35)] ring-1 ring-brand-blue-deep/5 backdrop-blur-xl"
-            : "max-w-7xl bg-transparent py-2 pl-2 pr-2",
+            ? "max-w-7xl bg-white/90 py-1 pl-4 pr-2 shadow-[0_10px_40px_-15px_rgba(49,62,69,0.35)] ring-1 ring-brand-blue-deep/5 backdrop-blur-xl"
+            : "max-w-7xl bg-white/95 py-2 pl-4 pr-2 shadow-[0_10px_40px_-15px_rgba(49,62,69,0.35)] ring-1 ring-brand-blue-deep/5 backdrop-blur-xl",
         )}
       >
-        {/* Logo */}
-        <Link href="/" className="relative flex items-center" aria-label="HEMERE CAPITAL, retour à l'accueil">
+        {/* Navigation desktop, partie gauche */}
+        <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Navigation principale">
+          {left.map(renderLink)}
+        </nav>
+
+        {/* Logo centré */}
+        <Link href="/" className="relative flex items-center xl:justify-self-center" aria-label="HEMERE CAPITAL, retour à l'accueil">
           <div className={cn("relative transition-all duration-500", isScrolled ? "h-14 w-14" : "h-[72px] w-[72px]")}>
             <Image src="/HEMERE logo 200x200px-sRGB.png" alt="HEMERE CAPITAL" fill priority sizes="72px" className="object-contain" />
           </div>
         </Link>
 
-        {/* Navigation desktop */}
-        <nav className="hidden items-center gap-1 xl:flex" aria-label="Navigation principale">
-          {links.map((link) => {
-            const active = isActive(pathname, link.href);
-            return (
-              <div key={link.href} className="group relative">
-                <Link
-                  href={link.href}
-                  aria-current={active ? "page" : undefined}
-                  className={cn(
-                    "relative flex items-center gap-1 rounded-full px-3.5 py-2 text-[14px] font-medium transition-colors",
-                    active ? "text-brand-blue-deep" : "text-brand-blue-deep/70 hover:text-brand-blue-deep",
-                  )}
-                >
-                  {link.name}
-                  {link.children && <ChevronDown className="h-3.5 w-3.5 opacity-60 transition-transform duration-300 group-hover:rotate-180" />}
-                  <span
-                    className={cn(
-                      "absolute inset-x-3.5 -bottom-0.5 h-px origin-left bg-brand-yellow-dark transition-transform duration-300",
-                      active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100",
-                    )}
-                  />
-                </Link>
-                {link.children && <DesktopDropdown link={link} />}
-              </div>
-            );
-          })}
-        </nav>
-
-        <div className="hidden items-center gap-2 xl:flex">
+        {/* Navigation desktop, partie droite */}
+        <div className="hidden items-center justify-end gap-0.5 xl:flex">
+          <nav className="flex items-center gap-0.5" aria-label="Navigation secondaire">
+            {right.map(renderLink)}
+          </nav>
           <Link
             href="/espace-client"
-            className="flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-medium text-brand-blue-deep transition-colors hover:bg-brand-blue-deep/5"
+            className="ml-1 flex items-center gap-2 rounded-full px-3 py-2.5 text-[14px] font-medium text-brand-blue-deep transition-colors hover:bg-brand-blue-deep/5"
           >
             <User className="h-4 w-4" />
             Espace client
           </Link>
           <Link
             href="/contact"
-            className="group/cta flex items-center gap-2 rounded-full bg-brand-blue-deep py-2 pl-5 pr-2 text-sm font-semibold text-white transition-colors hover:bg-brand-blue-main"
+            className="group/cta ml-1 flex items-center gap-2 rounded-full bg-brand-blue-deep py-2 pl-5 pr-2 text-sm font-semibold text-white transition-colors hover:bg-brand-blue-main"
           >
-            Nous contacter
+            Contact
             <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-yellow text-brand-blue-deep transition-transform duration-300 group-hover/cta:rotate-45">
               <ArrowUpRight className="h-4 w-4" />
             </span>
